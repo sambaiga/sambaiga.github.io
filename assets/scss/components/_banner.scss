@@ -41,16 +41,14 @@ body.blog:not(.writing-page) .quarto-title-banner {
     text-align: center;
   }
 
-  // The title and the description are one justified block of the same measure. Every line of the title is justified
-  // and its last line is centred, so that a short last line is not stretched into wide gaps, and a title is never
-  // hyphenated. The description is hyphenated, since a justified line in a narrow column opens wide gaps without it.
+  // The title is centred and never hyphenated. The description is justified over the same measure and hyphenated,
+  // since a justified line in a narrow column opens wide gaps without it.
   .quarto-title h1 {
     max-width: 52rem;
     margin-left: auto;
     margin-right: auto;
-    text-align: justify;
-    text-align-last: center;
-    text-wrap: pretty;
+    text-align: center;
+    text-wrap: balance;
     hyphens: manual;
   }
 
