@@ -23,6 +23,24 @@
     font-family: $headings-font-family;
     font-weight: $headings-font-weight;
     line-height: $headings-line-height;
+    text-align: center;
+  }
+
+  // Centre the title block on the whole banner. Quarto places it in the left column of the page grid, which stops short
+  // of the margin column and leaves the title left of the centre of the banner.
+  .quarto-title.column-page-left {
+    grid-column: page-start / page-end;
+  }
+
+  // The description is set justified, with hyphenation so that a narrow column does not open wide gaps, and with a
+  // measure that keeps a justified line readable on a wide screen.
+  .description {
+    max-width: 46rem;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
   }
 
   .quarto-title-meta {
@@ -32,6 +50,12 @@
     font-size: $font-size-sm;
     color: $gray-600;
   }
+}
+
+// The author, affiliation and date under the banner are centred on the same axis as the title above them.
+body.blog .quarto-title-meta-author.column-page-left,
+body.blog .quarto-title-meta.column-page-left {
+  grid-column: page-start / page-end;
 }
 
 /* =====================================================
