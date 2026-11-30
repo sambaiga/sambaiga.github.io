@@ -30,23 +30,38 @@ body.blog:not(.writing-page) .quarto-title-banner {
     border-color: rgba(255, 255, 255, 0.65) !important;
   }
 
-  // The title block is centred on the cover photo, with no hyphenated words in a title or its description
+  // The title block is centred on the cover photo. Quarto places it in the left column of the page grid, which stops
+  // short of the margin column, so it spans the whole banner.
+  .quarto-title.column-page-left {
+    grid-column: page-start / page-end;
+  }
+
   .quarto-title {
     padding-top: 1.5rem;
     text-align: center;
   }
 
+  // The title and the description are one justified block of the same measure. Every line of the title is justified
+  // and its last line is centred, so that a short last line is not stretched into wide gaps, and a title is never
+  // hyphenated. The description is hyphenated, since a justified line in a narrow column opens wide gaps without it.
   .quarto-title h1 {
-    text-wrap: balance;
+    max-width: 52rem;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: justify;
+    text-align-last: center;
+    text-wrap: pretty;
     hyphens: manual;
   }
 
   .quarto-title .description {
-    max-width: 46rem;
+    max-width: 52rem;
     margin-left: auto;
     margin-right: auto;
+    text-align: justify;
+    text-justify: inter-word;
     text-wrap: pretty;
-    hyphens: manual;
+    hyphens: auto;
   }
 
   .quarto-title .quarto-categories {
@@ -61,6 +76,11 @@ body.blog:not(.writing-page) {
     justify-content: center;
     text-align: center;
     column-gap: 3rem;
+  }
+
+  .quarto-title-meta-author.column-page-left,
+  .quarto-title-meta.column-page-left {
+    grid-column: page-start / page-end;
   }
 
   .quarto-title-meta-author {
