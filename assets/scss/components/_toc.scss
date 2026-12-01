@@ -18,6 +18,16 @@
   }
 }
 
+// Contents list of a post: regular weight for every entry and for the title; the active entry is told apart
+// by colour and the left rule, not by weight.
+#quarto-margin-sidebar nav[role="doc-toc"],
+#quarto-margin-sidebar nav[role="doc-toc"] a,
+#quarto-margin-sidebar nav[role="doc-toc"] .nav-link,
+#quarto-margin-sidebar nav[role="doc-toc"] .nav-link.active,
+#quarto-margin-sidebar #toc-title {
+  font-weight: $toc-font-weight-regular;
+}
+
 // Sidebar TOC navigation links
 .sidebar nav[role="doc-toc"] > ul li a {
   padding-top: $spacer-1;    // Consistent spacing
@@ -79,10 +89,10 @@
   #TOC {
     color: $dark-body-color;
   }
-  
+
   .quarto-listing-category {
     border-left-color: rgba($white, $opacity-20);
-    
+
     .quarto-category-count {
       color: rgba($dark-body-color, $opacity-70);
     }
