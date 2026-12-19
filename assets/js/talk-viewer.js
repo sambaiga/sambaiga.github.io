@@ -1,7 +1,8 @@
 // Slide viewer of the talk pages. It shows the pages of a PDF file one by one with pdf.js, which is kept in
 // assets/vendor/pdfjs and loaded only on these pages. The page marks its parts with data attributes: data-viewer (the
 // whole viewer, with data-pdf and data-lib), data-stage, data-canvas, data-prev, data-next, data-position,
-// data-progress, data-strip, data-full, data-fallback, and data-copy with data-cite for the citation.
+// data-progress, data-strip, data-full, data-fallback, and data-copy with data-cite for the citation. A talk whose
+// slides are an HTML deck has a data-deck section instead: a frame with a button for full screen.
 (function () {
   "use strict";
   var viewer = document.querySelector("[data-viewer]");
@@ -25,6 +26,30 @@
     });
   }
   initCopy();
+
+  function initDeck() {
+    var deck = document.querySelector("[data-deck]");
+    if (!deck) return;
+    var frame = deck.querySelector("iframe");
+    var button = deck.querySelector("[data-full]");
+    var enter = function () {
+      if (document.fullscreenElement) document.exitFullscreen();
+      else if (deck.requestFullscreen) deck.requestFullscreen();
+    };
+    if (button && deck.requestFullscreen) button.addEventListener("click", enter);
+    else if (button) button.hidden = true;
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "f" && !event.altKey && !event.ctrlKey && !event.metaKey && deck.requestFullscreen) enter();
+    });
+    frame.addEventListener("load", function () {
+      try {
+        frame.contentWindow.focus();
+      } catch (error) {
+        return;
+      }
+    });
+  }
+  initDeck();
   if (!viewer) return;
 
   var stage = viewer.querySelector("[data-stage]");

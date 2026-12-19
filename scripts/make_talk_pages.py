@@ -120,6 +120,60 @@ def header(talk: dict) -> str:
     return "\n".join([crumb, kind, title, f'<p class="tk-meta">{"".join(details)}</p>'])
 
 
+def is_html(talk: dict) -> bool:
+    """Tell whether the slides of a talk are an HTML deck and not a PDF file.
+
+    Args:
+        talk: One entry of the data file.
+
+    Returns:
+        True when ``slides`` names an HTML file.
+    """
+    return str(talk["slides"]).lower().endswith(".html")
+
+
+def site_path(path: str) -> str:
+    """Return the path of a file under ``files/slides`` as a page of a talk reads it.
+
+    Args:
+        path: A path of the data file, such as ``../../files/slides/lv-forecasting/index.html``.
+
+    Returns:
+        The same file relative to ``pages/talks/<slug>/``.
+    """
+    return "../" + str(path)
+
+
+def deck_viewer(talk: dict) -> str:
+    """Return the markup of the viewer of an HTML deck.
+
+    Args:
+        talk: One entry of the data file.
+
+    Returns:
+        A frame that shows the deck, with a button for full screen and links to open the deck and to download the PDF.
+    """
+    deck = site_path(talk["slides"])
+    title = escape(talk["title"], quote=True)
+    pdf = ""
+    if talk.get("pdf"):
+        pdf = f'\n    <a class="tp-tool" href="{site_path(talk["pdf"])}" download>'
+        pdf += '<i class="bi bi-download"></i>Download PDF</a>'
+    frame = f'<iframe src="{deck}" title="Slides: {title}" allow="fullscreen" allowfullscreen loading="lazy"></iframe>'
+    new_tab = f'<a class="tp-tool" href="{deck}" target="_blank" rel="noopener">'
+    new_tab += '<i class="bi bi-box-arrow-up-right"></i>Open in a new tab</a>'
+    return f"""<section class="tp-viewer tp-viewer--deck" data-deck aria-label="Slides">
+  <div class="tp-stage tp-stage--deck">
+    {frame}
+  </div>
+  <div class="tp-bar">
+    <span class="tp-keys"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> to move, <kbd>F</kbd> for full screen</span>
+    <button class="tp-tool" type="button" data-full><i class="bi bi-arrows-fullscreen"></i>Full screen</button>
+    {new_tab}{pdf}
+  </div>
+</section>"""
+
+
 def viewer(talk: dict) -> str:
     """Return the markup of the slide viewer.
 
@@ -127,8 +181,10 @@ def viewer(talk: dict) -> str:
         talk: One entry of the data file.
 
     Returns:
-        The viewer, which a script fills with the slides of the PDF file.
+        The viewer: a script fills it with the pages of a PDF file, and a frame shows an HTML deck.
     """
+    if is_html(talk):
+        return deck_viewer(talk)
     pdf = f"../../../files/slides/{Path(talk['slides']).name}"
     return f"""<section class="tp-viewer" data-viewer data-pdf="{pdf}" data-lib="../../../assets/vendor/pdfjs/"
   aria-label="Slides">
@@ -161,9 +217,20 @@ def details(talk: dict) -> str:
     Returns:
         A box with the links of the talk and a box with the citation.
     """
-    pdf = f"../../../files/slides/{Path(talk['slides']).name}"
     new = ' target="_blank" rel="noopener"'
-    links = [f'<a href="{pdf}" download><i class="bi bi-file-earmark-pdf"></i>Slides as a PDF file</a>']
+    links = []
+    if is_html(talk):
+        links.append(
+            f'<a href="{site_path(talk["slides"])}"{new}><i class="bi bi-easel2"></i>Slides in the browser</a>'
+        )
+    if is_html(talk) and talk.get("pdf"):
+        links.append(
+            f'<a href="{site_path(talk["pdf"])}" download>'
+            '<i class="bi bi-file-earmark-pdf"></i>Slides as a PDF file</a>'
+        )
+    if not is_html(talk):
+        pdf = f"../../../files/slides/{Path(talk['slides']).name}"
+        links.append(f'<a href="{pdf}" download><i class="bi bi-file-earmark-pdf"></i>Slides as a PDF file</a>')
     if talk.get("video"):
         links.append(f'<a href="{talk["video"]}"{new}><i class="bi bi-play-circle"></i>Video of the talk</a>')
     if talk.get("link"):
@@ -223,12 +290,14 @@ def page(talks: list[dict], index: int) -> str:
     title = talk["title"].replace('"', '\\"')
     description = f"Slides of the talk {title} at {talk['venue']}, {when(talk)}."
     body = "\n\n".join([header(talk), viewer(talk), details(talk), neighbours(talks, index)])
+    old = talk.get("aliases") or []
+    aliases = "aliases:\n" + "".join(f"  - ../{name}/index.html\n" for name in old) + "\n" if old else ""
     return f"""---
 title: ""
 pagetitle: "{title} | Talks | Anthony Faustine"
 description-meta: "{description.replace('"', "'")}"
 
-format:
+{aliases}format:
   html:
     page-layout: full
     body-classes: "talks-page talk-page"
