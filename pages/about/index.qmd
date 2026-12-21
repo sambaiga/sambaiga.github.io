@@ -43,11 +43,17 @@ author-meta: Anthony Faustine
 toc: false
 ---
 ::: {#hero-heading}
-At [Analog Devices](https://www.analog.com) I design and run machine learning systems for supply chain planning and intelligent edge products, taking ideas from early prototypes to reliable production systems. Over the past decade I have worked across manufacturing, industrial, energy and semiconductor domains.
+For more than ten years I have taken machine learning from research into operational use in supply chain, energy and manufacturing. My work combines the architecture and design of machine learning systems, the development of time series algorithms, and the MLOps practice that keeps them running in production.
 
-My technical work centres on probabilistic time series forecasting, Bayesian modelling and production MLOps. I care about clean architecture, robust deployment, and monitoring and governance once systems are live, and I work with business and product leaders to align technology roadmaps and AI investments with the value they are meant to create. I have a strong interest in innovation and technology management.
+At [Analog Devices](https://www.analog.com) I own the production operations of a business-critical supply chain forecasting platform and improve its forecasting model. I led its modernisation from MLOps level 0 to a governed production system, which cut the forecast cycle time by 60%.
 
-Alongside my industry role, I am active in research. My research develops methods and approaches for time series analysis and forecasting, mostly for power systems, from non-intrusive load monitoring to probabilistic net-load forecasting for low-voltage networks. I collaborate with [Lucas Pereira](https://www.alspereira.info/) at ITI, LARSyS, Técnico Lisboa on machine learning and data analytics solutions for clean energy systems and the broader energy transition.
+Earlier roles in energy and manufacturing applied the same approach to different operational problems. At Eaton I led applied AI research on forecasting, substation analytics and predictive maintenance for utilities and customers. At Irish Manufacturing Research, a predictive maintenance service that I directed cut unplanned downtime by 30%.
+
+Alongside the engineering, I work on the strategic management of innovation and technology. This includes aligning AI roadmaps and investments with the value they are meant to create, and advising executives. At Eaton I secured EUR 1.6 million in competitive funding as Principal Investigator.
+
+The methods draw on time series forecasting, Bayesian modelling and anomaly detection. I publish them in the [blog](../blog/index.html) and the [books](../books/index.html), together with open-source libraries such as [Twiga](https://sambaiga.github.io/twiga-docs/), [Milia](https://sambaiga.github.io/pundamilia-docs/) and [Popo](https://sambaiga.github.io/popo-docs/), so that other practitioners can apply them.
+
+My research, carried out with [Lucas Pereira](https://www.alspereira.info/) at ITI, LARSyS, Técnico Lisboa, focuses on time series forecasting for power systems. It ranges from non-intrusive load monitoring to probabilistic forecasting for low-voltage networks.
 
 ### Education
 
@@ -59,7 +65,7 @@ Alongside my industry role, I am active in research. My research develops method
 
 ### Open to
 
-I am open to research collaborations, technical speaking, and mentoring emerging AI engineers.
+I am open to research collaborations on forecasting under uncertainty, technical talks on production machine learning and AI strategy, and mentoring early-career AI engineers.
 
 ::: {.actions}
 [Download CV <i class="bi bi-download"></i>](/files/Anthony_CV_2026_ADI.pdf){.btn .btn-primary}
