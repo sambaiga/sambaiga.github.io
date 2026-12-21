@@ -35,7 +35,7 @@ At Analog Devices I develop demand forecasting methods for the semiconductor sup
 
 I presented my PhD defence at Instituto Superior Técnico in November 2026, on efficient and robust machine learning for net-load forecasting in low-voltage distribution systems.
 
-[Slides <i class="bi bi-easel" aria-hidden="true"></i>](../talks/phd-defence-2026/index.html){.btn .btn-outline-primary .btn-sm}
+[Slides <i class="bi bi-easel" aria-hidden="true"></i>](../talks/lv-forecasting/index.html){.btn .btn-outline-primary .btn-sm}
 [Papers <i class="bi bi-journal-text" aria-hidden="true"></i>](../publication/index.html){.btn .btn-outline-primary .btn-sm}
 :::
 
