@@ -93,6 +93,37 @@
     }
   }
 
+  // An HTML deck: a 16:9 frame that keeps its shape from a phone to full screen
+  .tp-stage--deck {
+    display: block;
+    min-height: 0;
+    padding: 1rem;
+
+    iframe {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 1px solid var(--ls-border);
+      background: #fff;
+      box-shadow: 0 16px 36px -18px rgba(15, 23, 42, 0.5);
+    }
+  }
+
+  .tp-viewer--deck:fullscreen {
+    .tp-stage--deck {
+      display: grid;
+      place-items: center;
+      padding: 0;
+      background: #000;
+    }
+
+    iframe {
+      width: min(100vw, calc((100vh - 3.4rem) * 16 / 9));
+      border: 0;
+      box-shadow: none;
+    }
+  }
+
   .tp-fallback {
     margin: 0;
     color: var(--ls-muted);
@@ -362,6 +393,10 @@
 
     .tp-stage {
       padding: 0.5rem 0.5rem 3.4rem;
+    }
+
+    .tp-stage--deck {
+      padding: 0.5rem;
     }
 
     // On a phone the arrows sit below the slide, so they never cover it

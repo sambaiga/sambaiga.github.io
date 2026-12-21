@@ -3,6 +3,9 @@ title: ""
 pagetitle: "Efficient and Robust Machine Learning for Net-Load Forecasting in Low-Voltage Distribution Systems | Talks | Anthony Faustine"
 description-meta: "Slides of the talk Efficient and Robust Machine Learning for Net-Load Forecasting in Low-Voltage Distribution Systems at Instituto Superior Técnico, November 2026."
 
+aliases:
+  - ../phd-defence-2026/index.html
+
 format:
   html:
     page-layout: full
@@ -22,30 +25,21 @@ toc: false
 <h1 class="tp-title no-anchor">Efficient and Robust Machine Learning for Net-Load Forecasting in Low-Voltage Distribution Systems</h1>
 <p class="tk-meta"><span><i class="bi bi-building"></i>Instituto Superior Técnico</span><span><i class="bi bi-geo-alt"></i>Lisbon</span><span><i class="bi bi-calendar3"></i>November 2026</span></p>
 
-<section class="tp-viewer" data-viewer data-pdf="../../../files/slides/PhD_defence_2026.pdf" data-lib="../../../assets/vendor/pdfjs/"
-  aria-label="Slides">
-  <div class="tp-stage" data-stage>
-    <button class="tp-nav tp-nav--prev" type="button" data-prev aria-label="Previous slide">
-      <i class="bi bi-chevron-left"></i></button>
-    <canvas data-canvas role="img" aria-label="Slide"></canvas>
-    <button class="tp-nav tp-nav--next" type="button" data-next aria-label="Next slide">
-      <i class="bi bi-chevron-right"></i></button>
-    <p class="tp-fallback" data-fallback>The slides need JavaScript. <a href="../../../files/slides/PhD_defence_2026.pdf">Open the PDF file</a>.</p>
+<section class="tp-viewer tp-viewer--deck" data-deck aria-label="Slides">
+  <div class="tp-stage tp-stage--deck">
+    <iframe src="../../../files/slides/lv-forecasting/index.html" title="Slides: Efficient and Robust Machine Learning for Net-Load Forecasting in Low-Voltage Distribution Systems" allow="fullscreen" allowfullscreen loading="lazy"></iframe>
   </div>
-  <div class="tp-progress"><i data-progress></i></div>
   <div class="tp-bar">
-    <span data-position aria-live="polite"></span>
-    <span class="tp-keys"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> to move</span>
+    <span class="tp-keys"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> to move, <kbd>F</kbd> for full screen</span>
     <button class="tp-tool" type="button" data-full><i class="bi bi-arrows-fullscreen"></i>Full screen</button>
-    <a class="tp-tool tp-tool--main" href="../../../files/slides/PhD_defence_2026.pdf" download>
-      <i class="bi bi-download"></i>Download PDF</a>
+    <a class="tp-tool" href="../../../files/slides/lv-forecasting/index.html" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open in a new tab</a>
+    <a class="tp-tool" href="../../../files/slides/lv-forecasting.pdf" download><i class="bi bi-download"></i>Download PDF</a>
   </div>
-  <div class="tp-strip" data-strip role="group" aria-label="Slide thumbnails"></div>
 </section>
 
 <div class="tp-boxes">
   <section class="tp-box">
-    <h2 class="no-anchor"><i class="bi bi-link-45deg"></i>Links</h2><p>32 pages, click by click</p><ul><li><a href="../../../files/slides/PhD_defence_2026.pdf" download><i class="bi bi-file-earmark-pdf"></i>Slides as a PDF file</a></li></ul>
+    <h2 class="no-anchor"><i class="bi bi-link-45deg"></i>Links</h2><p>21 slides</p><ul><li><a href="../../../files/slides/lv-forecasting/index.html" target="_blank" rel="noopener"><i class="bi bi-easel2"></i>Slides in the browser</a></li><li><a href="../../../files/slides/lv-forecasting.pdf" download><i class="bi bi-file-earmark-pdf"></i>Slides as a PDF file</a></li></ul>
   </section>
   <section class="tp-box">
     <h2 class="no-anchor"><i class="bi bi-quote"></i>Cite these slides</h2>

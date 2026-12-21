@@ -102,7 +102,7 @@
         <div class="tk-foot">
           <span><%= t.pages || "" %></span>
           <div class="tk-actions">
-<% if (t.slides) { %>            <a class="tk-link tk-link--main" href="<%= t.slides %>" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i>Slides</a>
+<% if (t.slides) { %>            <a class="tk-link tk-link--main" href="<%= t.slides %>" target="_blank" rel="noopener"><i class="bi bi-<%= /\.html$/i.test(t.slides) ? 'easel2' : 'file-earmark-pdf' %>"></i>Slides</a>
 <% } %><% if (t.video) { %>            <a class="tk-link<%= t.slides ? '' : ' tk-link--main' %>" href="<%= t.video %>" target="_blank" rel="noopener"><i class="bi bi-play-circle"></i>Video</a>
 <% } else if (t.link && !t.slides) { %>            <a class="tk-link tk-link--main" href="<%= t.link %>" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Event</a>
 <% } %>          </div>
