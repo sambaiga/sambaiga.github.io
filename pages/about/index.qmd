@@ -2,7 +2,7 @@
 title: "Anthony Faustine"
 subtitle: "Principal ML Engineer<br>Analog Devices, Ireland"
 pagetitle: "Anthony Faustine | Portfolio"
-description-meta: "Principal ML Engineer at Analog Devices, Ireland, designing and running machine learning systems for supply chain and edge applications, with research on time series analysis and forecasting for power systems and supply chain. PhD in Computer Science and Engineering from Técnico Lisboa."
+description-meta: "Principal ML Engineer at Analog Devices, Ireland, designing and running machine learning systems for supply chain, energy and manufacturing, and advising on the strategic management of technology and innovation."
 
 about:
   id: hero-heading
@@ -43,9 +43,9 @@ author-meta: Anthony Faustine
 toc: false
 ---
 ::: {#hero-heading}
-I translate machine learning research into reliable production systems for supply chain, energy, manufacturing, agriculture, and smart technologies. I align engineering with strategy to ensure AI roadmaps and investments deliver their intended value.
+I design and run machine learning systems that organisations rely on, from architecture to production operation. My work spans supply chain, energy and manufacturing, and I advise on the strategic management of technology and innovation.
 
-My work covers the full lifecycle, including architecture, system design, algorithm development, deployment, and governance. At [Analog Devices](https://www.analog.com), I manage production operations for a business-critical supply chain forecasting platform and continuously improve its forecasting model. I led its modernisation from MLOps level 0 to a governed production system, reducing forecast cycle time by 60%.
+I work across the full lifecycle, including system design, algorithm development, deployment, and governance. At [Analog Devices](https://www.analog.com), I manage production operations for a business-critical supply chain forecasting platform and continuously improve its forecasting model. I led its modernisation from MLOps level 0 to a governed production system, reducing forecast cycle time by 60%.
 
 In earlier roles in energy and manufacturing, I applied this approach to different operational problems. At Eaton, I led product development for power systems, including forecasting for building energy management and EV charging planning. The products also covered predictive maintenance analytics for substations and battery management systems. At Irish Manufacturing Research, I developed predictive maintenance for CNC machines and computer vision for visual inspection, and the maintenance service reduced unplanned downtime by 30%.
 
