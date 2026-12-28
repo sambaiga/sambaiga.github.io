@@ -45,7 +45,7 @@
   icon: "mortarboard-fill"
   cover: "../../images/books/thesis-cover.jpg"
   cover_titled: true
-  variant: "energy"
+  variant: "paper"
   status: "available"
   status_label: "Available"
   status_icon: "check-circle-fill"
