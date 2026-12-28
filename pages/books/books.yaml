@@ -35,6 +35,24 @@
   chapters: "Volume 2 · 1 Part · 3 Chapters"
   url: "https://sambaiga.github.io/mbuga/operations/"
   page: "mbuga.html#operations"
+- title: "Efficient and Robust Machine Learning for Net-Load Forecasting in Low-Voltage Distribution Systems"
+  subtitle: "PhD thesis, Instituto Superior Técnico, Universidade de Lisboa"
+  description: "Lightweight deep neural networks that forecast the net load of the low-voltage substation probabilistically, with reliable uncertainty estimates and an inference time up to 90% lower than that of more complex networks. The thesis covers fair evaluation and input selection, lightweight models, fully parameterised quantiles, conformal coverage and joint modelling of active power, reactive power and voltage. All methods are implemented in open-source software."
+  author: "Anthony Faustine"
+  year: 2026
+  shelf: "Doctoral thesis"
+  genre: "Time Series & Machine Learning"
+  icon: "mortarboard-fill"
+  cover: "../../images/books/thesis-cover.jpg"
+  cover_titled: true
+  variant: "energy"
+  status: "available"
+  status_label: "Available"
+  status_icon: "check-circle-fill"
+  tags: ["Net-load Forecasting", "Probabilistic Forecasting", "Deep Learning", "Distribution Networks", "Conformal Prediction"]
+  chapters: "8 Chapters · 203 pages"
+  url: "https://sambaiga.github.io/thesis-book/"
+
 - title: "From Data to Impact"
   subtitle: "A Structured Path from Python Fundamentals to Production-Ready Data Science"
   description: "A structured, project-based path from Python fundamentals to production-ready data science and MLOps, built to be run and not just read. Ten parts across more than 20 chapters, from Python core and NumPy through classical ML, deep learning, LLMs and MLOps deployment."
