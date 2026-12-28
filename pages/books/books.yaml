@@ -53,6 +53,24 @@
   chapters: "8 Chapters · 203 pages"
   url: "https://sambaiga.github.io/thesis-book/"
 
+- title: "Maximising AI Value: Strategic Approaches and Practical Frameworks for Organisational Success"
+  subtitle: "MSc thesis, Technological University Dublin"
+  description: "Why organisations that invest in artificial intelligence often fail to turn the investment into business value, and what strategic roadmapping can do about it. A systematic review of 23 studies and interviews with eleven practitioners yield seven guidelines and two frameworks, the AI Business Model Innovation Framework and the Strategic AI Roadmapping Framework."
+  author: "Anthony Faustine"
+  year: 2024
+  shelf: "Master's thesis"
+  genre: "AI Strategy & Innovation"
+  icon: "mortarboard-fill"
+  cover: "../../images/books/msc-thesis-cover.jpg"
+  cover_titled: true
+  variant: "paper"
+  status: "available"
+  status_label: "Available"
+  status_icon: "check-circle-fill"
+  tags: ["AI Strategy", "Strategic Roadmapping", "Business Model Innovation", "Value Creation", "Dynamic Capabilities"]
+  chapters: "5 Chapters · 3 Appendices"
+  url: "https://sambaiga.github.io/msc-thesis-book/"
+
 - title: "From Data to Impact"
   subtitle: "A Structured Path from Python Fundamentals to Production-Ready Data Science"
   description: "A structured, project-based path from Python fundamentals to production-ready data science and MLOps, built to be run and not just read. Ten parts across more than 20 chapters, from Python core and NumPy through classical ML, deep learning, LLMs and MLOps deployment."

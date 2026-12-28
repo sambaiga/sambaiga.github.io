@@ -29,7 +29,7 @@ toc: false
 
 <h1>Books</h1>
 
-<p>Books on machine learning for time series, data science practice and relationships, and the doctoral thesis on net-load forecasting. The two volumes on time series are worked on energy and supply chain data, with the code of every figure in a companion notebook.</p>
+<p>Books on machine learning for time series, data science practice and relationships, the doctoral thesis on net-load forecasting and the master's thesis on the value of AI investments. The two volumes on time series are worked on energy and supply chain data, with the code of every figure in a companion notebook.</p>
 
 </div>
 
