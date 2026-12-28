@@ -41,6 +41,16 @@
       --art-to: #983d21;
     }
 
+    // A cover on a white page (the thesis): no tint behind it, the true A4 shape so that nothing is cropped, and a
+    // hairline so that the white page does not dissolve into the white card.
+    &--paper {
+      --art-from: #fff;
+      --art-to: #fff;
+      aspect-ratio: 1 / 1.414;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+    }
+
     .bi {
       color: #fff !important;
     }
