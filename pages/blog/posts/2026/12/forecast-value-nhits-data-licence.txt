@@ -1,0 +1,26 @@
+Data licence for "Forecast Value, Part 2"
+
+Files covered
+  forecast-value-nhits-network-record.parquet
+  forecast-value-nhits-network-selected.csv
+  forecast-value-nhits-network.csv
+
+Licence
+  Copyright 2026 Anthony Faustine. These files are licensed under the Creative Commons
+  Attribution 4.0 International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+  You may share and adapt them for any purpose, including commercially, if you give appropriate
+  credit, link to the licence and indicate if changes were made.
+
+Suggested credit
+  Anthony Faustine, simulated apparent power of five transformers of the HPK11 network, 2026,
+  from the post "Forecast Value, Part 2" at sambaiga.github.io, CC BY 4.0.
+
+Origin
+  The records are the output of a time-series power flow run by the author with popo. The network
+  model and the household demand come from the MV-LV-Networks repository of Team Nando,
+  released under the BSD 3-Clause licence: https://github.com/Team-Nando/MV-LV-Networks
+  The published record is rounded to 0.01 kVA and the irradiance to 0.1 W/m2.
+
+No warranty
+  The records are simulated. They are provided as is, without warranty of any kind.
