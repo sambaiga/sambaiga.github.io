@@ -16,10 +16,10 @@
   area: tooling
   logo: ../../images/projects/kinyonga.svg
   github: https://github.com/sambaiga/kinyonga
-  description: Generator for Quarto documents in one brand, with a profile for a letter, a CV, a slide deck and a book. Every project starts from one brand file and one identity file, a pinned Quarto and checks for colour contrast and fonts.
+  description: Generator for Quarto documents in one brand, with six profiles for a letter, a CV, a slide deck, a one-page explainer, a book and a personal website with a highlights carousel, news, software, talks and publications. Every project starts from one brand file and one identity file, a pinned Quarto and checks for colour contrast, fonts and the finished site.
   status: Active
   year: 2026
-  updated: 2026-11
+  updated: 2026-12
 - title: Popo
   group: library
   area: energy
