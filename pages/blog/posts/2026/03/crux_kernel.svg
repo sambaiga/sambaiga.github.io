@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-30T14:29:52.106329</dc:date>
+    <dc:date>2026-12-30T14:38:11.252398</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 0 0 0 5.666087
 L 0 254.973913 
 Q 0 260.64 5.6592 260.64 
 z
-" clip-path="url(#paa89307e39)" style="fill: #ffffff; stroke: #cbd5e1; stroke-width: 0.425; stroke-linejoin: miter"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: #ffffff; stroke: #cbd5e1; stroke-width: 0.425; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 100.16784 73.65913 
@@ -53,7 +53,7 @@ Q 96.2064 11.332174 96.2064 15.298435
 L 96.2064 69.69287 
 Q 96.2064 73.65913 100.16784 73.65913 
 z
-" clip-path="url(#paa89307e39)" style="fill: #eaf3fa"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: #eaf3fa"/>
    </g>
    <g id="patch_4">
     <path d="M 100.16784 158.650435 
@@ -66,7 +66,7 @@ Q 96.2064 96.323478 96.2064 100.289739
 L 96.2064 154.684174 
 Q 96.2064 158.650435 100.16784 158.650435 
 z
-" clip-path="url(#paa89307e39)" style="fill: #eaf3fa"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: #eaf3fa"/>
    </g>
    <g id="patch_5">
     <path d="M 100.16784 243.641739 
@@ -79,7 +79,7 @@ Q 96.2064 181.314783 96.2064 185.281043
 L 96.2064 239.675478 
 Q 96.2064 243.641739 100.16784 243.641739 
 z
-" clip-path="url(#paa89307e39)" style="fill: #eaf3fa"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: #eaf3fa"/>
    </g>
    <g id="patch_6">
     <path d="M 15.27984 243.641739 
@@ -92,7 +92,7 @@ Q 11.3184 11.332174 11.3184 15.298435
 L 11.3184 239.675478 
 Q 11.3184 243.641739 15.27984 243.641739 
 z
-" clip-path="url(#paa89307e39)" style="fill: #fcefea"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: #fcefea"/>
    </g>
    <g id="text_1">
     <!-- Diagnosis -->
@@ -2238,12 +2238,12 @@ z
    <g id="patch_7">
     <path d="M 183.924 75.358957 
 Q 183.924 84.991304 183.924 93.673323 
-" clip-path="url(#paa89307e39)" style="fill: none; stroke: #1e293b; stroke-width: 0.85; stroke-linecap: round"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: none; stroke: #1e293b; stroke-width: 0.85; stroke-linecap: round"/>
     <path d="M 185.324 90.873323 
 L 183.924 93.673323 
 L 182.524 90.873323 
 z
-" clip-path="url(#paa89307e39)" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.85; stroke-linecap: round"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.85; stroke-linecap: round"/>
    </g>
    <g id="text_10">
     <!-- shapes -->
@@ -2259,12 +2259,12 @@ z
    <g id="patch_8">
     <path d="M 183.924 160.350261 
 Q 183.924 169.982609 183.924 178.664628 
-" clip-path="url(#paa89307e39)" style="fill: none; stroke: #1e293b; stroke-width: 0.85; stroke-linecap: round"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: none; stroke: #1e293b; stroke-width: 0.85; stroke-linecap: round"/>
     <path d="M 185.324 175.864628 
 L 183.924 178.664628 
 L 182.524 175.864628 
 z
-" clip-path="url(#paa89307e39)" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.85; stroke-linecap: round"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.85; stroke-linecap: round"/>
    </g>
    <g id="text_11">
     <!-- drives -->
@@ -2343,8 +2343,8 @@ z
     </g>
    </g>
    <g id="text_13">
-    <!-- The one -->
-    <g style="fill: #1e293b" transform="translate(28.049125 120.484773) scale(0.076 -0.076)">
+    <!-- The most -->
+    <g style="fill: #1e293b" transform="translate(25.666406 126.472053) scale(0.076 -0.076)">
      <defs>
       <path id="LibreFranklin-Regular-b9" d="M 269 4678 
 Q 269 4710 285 4729 
@@ -2372,29 +2372,70 @@ z
      <use xlink:href="#LibreFranklin-Regular-139" transform="translate(64.5 0)"/>
      <use xlink:href="#LibreFranklin-Regular-118" transform="translate(122.90625 0)"/>
      <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(181 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(202.40625 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(262.3125 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(320.71875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-15e" transform="translate(202.40625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(293 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(352.90625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(402.8125 0)"/>
     </g>
-    <!-- obstacle that, -->
-    <g style="fill: #1e293b" transform="translate(18.452938 131.954051) scale(0.076 -0.076)">
-     <use xlink:href="#LibreFranklin-Regular-16b"/>
-     <use xlink:href="#LibreFranklin-Regular-108" transform="translate(59.90625 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(119.8125 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(169.71875 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(208.421875 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-109" transform="translate(263.21875 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-155" transform="translate(317.421875 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(341.328125 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(399.421875 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(420.828125 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(459.53125 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(517.9375 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(571.4375 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-317" transform="translate(610.140625 0)"/>
+    <!-- important -->
+    <g style="fill: #1e293b" transform="translate(24.898688 137.857613) scale(0.076 -0.076)">
+     <use xlink:href="#LibreFranklin-Regular-13e"/>
+     <use xlink:href="#LibreFranklin-Regular-15e" transform="translate(23.90625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-18e" transform="translate(114.5 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(174.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-191" transform="translate(234.109375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(272.40625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(311.109375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(365.90625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(423.015625 0)"/>
     </g>
-    <!-- if removed, -->
-    <g style="fill: #1e293b" transform="translate(22.777813 143.928611) scale(0.076 -0.076)">
+    <!-- challenge that -->
+    <g style="fill: #1e293b" transform="translate(17.404375 149.794173) scale(0.076 -0.076)">
+     <use xlink:href="#LibreFranklin-Regular-109"/>
+     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(54.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(112.609375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-155" transform="translate(167.40625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-155" transform="translate(191.3125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(215.21875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(273.3125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-131" transform="translate(331.71875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(390.125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(448.21875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(469.625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(508.328125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(566.734375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(620.234375 0)"/>
+    </g>
+    <!-- can be solved -->
+    <g style="fill: #1e293b" transform="translate(18.376938 162.395733) scale(0.076 -0.076)">
+     <use xlink:href="#LibreFranklin-Regular-109"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(54.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(109 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(167.40625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-108" transform="translate(188.8125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(248.71875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(306.8125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(328.21875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(379.421875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-155" transform="translate(439.328125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1c4" transform="translate(463.234375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(515.34375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(573.4375 0)"/>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 75.26736 42.495652 
+Q 84.888 42.495652 93.558311 42.495652 
+" clip-path="url(#p3f0d90fad3)" style="fill: none; stroke-dasharray: 2.55,1.7; stroke-dashoffset: 0; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 90.758311 41.095652 
+L 93.558311 42.495652 
+L 90.758311 43.895652 
+z
+" clip-path="url(#p3f0d90fad3)" style="fill: #e26029; stroke-dasharray: 2.55,1.7; stroke-dashoffset: 0; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <!-- found -->
+    <g style="fill: #bf5123" transform="translate(76.759849 24.913371) scale(0.066 -0.066)">
      <defs>
       <path id="LibreFranklin-Regular-130" d="M 2208 3392 
 Q 2240 3392 2256 3373 
@@ -2433,22 +2474,6 @@ L 2208 3392
 L 2208 3392 
 z
 " transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#LibreFranklin-Regular-13e"/>
-     <use xlink:href="#LibreFranklin-Regular-130" transform="translate(23.90625 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(61.8125 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-191" transform="translate(83.21875 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(120.21875 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-15e" transform="translate(178.3125 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(268.90625 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-1c4" transform="translate(326.21875 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(378.328125 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(436.421875 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-317" transform="translate(496.328125 0)"/>
-    </g>
-    <!-- unlocks the -->
-    <g style="fill: #1e293b" transform="translate(22.1045 156.408453) scale(0.076 -0.076)">
-     <defs>
       <path id="LibreFranklin-Regular-1ad" d="M 1645 358 
 Q 1920 358 2173 508 
 Q 2426 659 2675 915 
@@ -2478,77 +2503,7 @@ Q 1338 358 1645 358
 L 1645 358 
 z
 " transform="scale(0.015625)"/>
-      <path id="LibreFranklin-Regular-152" d="M 3424 102 
-Q 3450 64 3437 32 
-Q 3424 0 3366 0 
-L 2918 0 
-Q 2880 0 2851 19 
-Q 2822 38 2803 77 
-L 1837 1734 
-Q 1824 1760 1808 1769 
-Q 1792 1779 1760 1747 
-L 1082 1062 
-Q 1056 1037 1046 1008 
-Q 1037 979 1037 934 
-L 1037 109 
-Q 1037 45 1014 22 
-Q 992 0 922 0 
-L 595 0 
-Q 531 0 515 19 
-Q 499 38 499 90 
-L 499 4659 
-Q 499 4749 570 4749 
-L 960 4749 
-Q 1037 4749 1037 4666 
-L 1037 1696 
-Q 1037 1645 1049 1635 
-Q 1062 1626 1101 1670 
-L 2682 3315 
-Q 2752 3392 2816 3392 
-L 3206 3392 
-Q 3270 3392 3280 3357 
-Q 3290 3322 3238 3270 
-L 2227 2240 
-Q 2208 2221 2205 2195 
-Q 2202 2170 2221 2131 
-L 3424 102 
-L 3424 102 
-z
-" transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#LibreFranklin-Regular-1ad"/>
-     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(57.90625 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-155" transform="translate(116.3125 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(140.21875 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-109" transform="translate(200.125 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-152" transform="translate(254.328125 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(307.4375 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(358.640625 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(380.046875 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(418.75 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(477.15625 0)"/>
-    </g>
-    <!-- rest -->
-    <g style="fill: #1e293b" transform="translate(35.463281 168.261294) scale(0.076 -0.076)">
-     <use xlink:href="#LibreFranklin-Regular-191"/>
-     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(37 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(95.09375 0)"/>
-     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(145 0)"/>
-    </g>
-   </g>
-   <g id="patch_9">
-    <path d="M 75.26736 42.495652 
-Q 84.888 42.495652 93.558311 42.495652 
-" clip-path="url(#paa89307e39)" style="fill: none; stroke-dasharray: 2.55,1.7; stroke-dashoffset: 0; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
-    <path d="M 90.758311 41.095652 
-L 93.558311 42.495652 
-L 90.758311 43.895652 
-z
-" clip-path="url(#paa89307e39)" style="fill: #e26029; stroke-dasharray: 2.55,1.7; stroke-dashoffset: 0; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
-   </g>
-   <g id="text_14">
-    <!-- found -->
-    <g style="fill: #bf5123" transform="translate(76.759849 24.913371) scale(0.066 -0.066)">
      <use xlink:href="#LibreFranklin-Regular-130"/>
      <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(35.90625 0)"/>
      <use xlink:href="#LibreFranklin-Regular-1ad" transform="translate(95.8125 0)"/>
@@ -2568,12 +2523,12 @@ z
    <g id="patch_10">
     <path d="M 75.26736 127.486957 
 Q 84.888 127.486957 93.558311 127.486957 
-" clip-path="url(#paa89307e39)" style="fill: none; stroke-dasharray: 2.55,1.7; stroke-dashoffset: 0; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: none; stroke-dasharray: 2.55,1.7; stroke-dashoffset: 0; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
     <path d="M 90.758311 126.086957 
 L 93.558311 127.486957 
 L 90.758311 128.886957 
 z
-" clip-path="url(#paa89307e39)" style="fill: #e26029; stroke-dasharray: 2.55,1.7; stroke-dashoffset: 0; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: #e26029; stroke-dasharray: 2.55,1.7; stroke-dashoffset: 0; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
    </g>
    <g id="text_15">
     <!-- built -->
@@ -2597,12 +2552,12 @@ z
    <g id="patch_11">
     <path d="M 75.26736 212.478261 
 Q 84.888 212.478261 93.558311 212.478261 
-" clip-path="url(#paa89307e39)" style="fill: none; stroke-dasharray: 2.55,1.7; stroke-dashoffset: 0; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: none; stroke-dasharray: 2.55,1.7; stroke-dashoffset: 0; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
     <path d="M 90.758311 211.078261 
 L 93.558311 212.478261 
 L 90.758311 213.878261 
 z
-" clip-path="url(#paa89307e39)" style="fill: #e26029; stroke-dasharray: 2.55,1.7; stroke-dashoffset: 0; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+" clip-path="url(#p3f0d90fad3)" style="fill: #e26029; stroke-dasharray: 2.55,1.7; stroke-dashoffset: 0; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
    </g>
    <g id="text_16">
     <!-- built -->
@@ -2966,7 +2921,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="paa89307e39">
+  <clipPath id="p3f0d90fad3">
    <rect x="0" y="0" width="282.96" height="260.64"/>
   </clipPath>
  </defs>

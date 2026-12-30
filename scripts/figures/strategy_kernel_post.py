@@ -71,7 +71,7 @@ def kernel():
     card(ax, 0, ys[2], 22.0, height - ys[2], WARNING_TINT)
     _glyph(ax, (11.0, height - 10.0), "bullseye", 16, PV)
     _text(ax, (11.0, height - 19.0), "The crux", HEADING, LABEL, ink(PV), ha="center", va="center")
-    _text(ax, (11.0, height / 2 - 4.0), wrap("The one obstacle that, if removed, unlocks the rest", 14), TEXT, SMALL, NETWORK, ha="center", va="center", linespacing=1.3)
+    _text(ax, (11.0, height / 2 - 4.0), wrap("The most important challenge that can be solved", 14), TEXT, SMALL, NETWORK, ha="center", va="center", linespacing=1.3)
     labels = ("found within", "built around", "built around")
     for y, label in zip(ys, labels, strict=True):
         arrow(ax, (22.6, y + h / 2), (cx - 0.6, y + h / 2), PV, dash=(0, (3, 2)))
