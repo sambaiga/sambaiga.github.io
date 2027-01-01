@@ -53,6 +53,16 @@
   pypi: https://pypi.org/project/twiga/
   docs: https://sambaiga.github.io/twiga-docs/
   book: true
+- title: Pweza
+  group: library
+  area: visualisation
+  logo: ../../images/projects/pweza.svg
+  description: "Figures, tables and diagrams in one brand: charts drawn with lets-plot, plotnine or matplotlib, tables with Great Tables and block diagrams, all from one palette and one set of size and label rules, with presets for screen, dark pages and print."
+  status: Active
+  year: 2026
+  updated: 2027-01
+  docs: https://sambaiga.github.io/pweza-docs/
+  github: https://github.com/sambaiga/pweza
 - title: Deep-NILMtk
   group: community
   area: nilm
