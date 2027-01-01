@@ -1,0 +1,9 @@
+series,entropy,wis,coverage,spread
+EV charging,0.02,88.3528,0.8958,0.0424
+EV charging,0.1,86.418,0.9213,0.019
+EV charging,0.5,85.0359,0.9167,0.0142
+EV charging,2.0,84.4588,0.9028,0.0079
+PV output,0.02,0.2854,0.756,0.035
+PV output,0.1,0.3078,0.9085,0.0346
+PV output,0.5,0.2942,0.9064,0.0148
+PV output,2.0,0.3209,0.8911,0.0093
