@@ -1,0 +1,2551 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="282.96pt" height="297.36pt" viewBox="0 0 282.96 297.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-30T15:06:11.691823</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 297.36 
+L 282.96 297.36 
+L 282.96 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 5.6592 297.36 
+L 277.3008 297.36 
+Q 282.96 297.36 282.96 291.696 
+L 282.96 5.664 
+Q 282.96 0 277.3008 0 
+L 5.6592 0 
+Q 0 0 0 5.664 
+L 0 291.696 
+Q 0 297.36 5.6592 297.36 
+z
+" clip-path="url(#p014477253d)" style="fill: #ffffff; stroke: #cbd5e1; stroke-width: 0.425; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 80.36064 82.128 
+L 157.32576 82.128 
+Q 161.2872 82.128 161.2872 78.1632 
+L 161.2872 43.6128 
+Q 161.2872 39.648 157.32576 39.648 
+L 80.36064 39.648 
+Q 76.3992 39.648 76.3992 43.6128 
+L 76.3992 78.1632 
+Q 76.3992 82.128 80.36064 82.128 
+z
+" clip-path="url(#p014477253d)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 0.51; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 182.22624 82.128 
+L 264.85056 82.128 
+Q 268.812 82.128 268.812 78.1632 
+L 268.812 43.6128 
+Q 268.812 39.648 264.85056 39.648 
+L 182.22624 39.648 
+Q 178.2648 39.648 178.2648 43.6128 
+L 178.2648 78.1632 
+Q 178.2648 82.128 182.22624 82.128 
+z
+" clip-path="url(#p014477253d)" style="fill: #fcefea"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 80.36064 133.104 
+L 157.32576 133.104 
+Q 161.2872 133.104 161.2872 129.1392 
+L 161.2872 94.5888 
+Q 161.2872 90.624 157.32576 90.624 
+L 80.36064 90.624 
+Q 76.3992 90.624 76.3992 94.5888 
+L 76.3992 129.1392 
+Q 76.3992 133.104 80.36064 133.104 
+z
+" clip-path="url(#p014477253d)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 0.51; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 182.22624 133.104 
+L 264.85056 133.104 
+Q 268.812 133.104 268.812 129.1392 
+L 268.812 94.5888 
+Q 268.812 90.624 264.85056 90.624 
+L 182.22624 90.624 
+Q 178.2648 90.624 178.2648 94.5888 
+L 178.2648 129.1392 
+Q 178.2648 133.104 182.22624 133.104 
+z
+" clip-path="url(#p014477253d)" style="fill: #fcefea"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 80.36064 184.08 
+L 157.32576 184.08 
+Q 161.2872 184.08 161.2872 180.1152 
+L 161.2872 145.5648 
+Q 161.2872 141.6 157.32576 141.6 
+L 80.36064 141.6 
+Q 76.3992 141.6 76.3992 145.5648 
+L 76.3992 180.1152 
+Q 76.3992 184.08 80.36064 184.08 
+z
+" clip-path="url(#p014477253d)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 0.51; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 182.22624 184.08 
+L 264.85056 184.08 
+Q 268.812 184.08 268.812 180.1152 
+L 268.812 145.5648 
+Q 268.812 141.6 264.85056 141.6 
+L 182.22624 141.6 
+Q 178.2648 141.6 178.2648 145.5648 
+L 178.2648 180.1152 
+Q 178.2648 184.08 182.22624 184.08 
+z
+" clip-path="url(#p014477253d)" style="fill: #fcefea"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 80.36064 235.056 
+L 157.32576 235.056 
+Q 161.2872 235.056 161.2872 231.0912 
+L 161.2872 196.5408 
+Q 161.2872 192.576 157.32576 192.576 
+L 80.36064 192.576 
+Q 76.3992 192.576 76.3992 196.5408 
+L 76.3992 231.0912 
+Q 76.3992 235.056 80.36064 235.056 
+z
+" clip-path="url(#p014477253d)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 0.51; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 182.22624 235.056 
+L 264.85056 235.056 
+Q 268.812 235.056 268.812 231.0912 
+L 268.812 196.5408 
+Q 268.812 192.576 264.85056 192.576 
+L 182.22624 192.576 
+Q 178.2648 192.576 178.2648 196.5408 
+L 178.2648 231.0912 
+Q 178.2648 235.056 182.22624 235.056 
+z
+" clip-path="url(#p014477253d)" style="fill: #fcefea"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 15.27984 286.032 
+L 267.68016 286.032 
+Q 271.6416 286.032 271.6416 282.0672 
+L 271.6416 256.0128 
+Q 271.6416 252.048 267.68016 252.048 
+L 15.27984 252.048 
+Q 11.3184 252.048 11.3184 256.0128 
+L 11.3184 282.0672 
+Q 11.3184 286.032 15.27984 286.032 
+z
+" clip-path="url(#p014477253d)" style="fill: #fcefea"/>
+   </g>
+   <g id="text_1">
+    <!-- What leaders see -->
+    <g style="fill: #1e293b" transform="translate(79.2288 22.604) scale(0.08 -0.08)">
+     <defs>
+      <path id="Jost-SemiBold-66" d="M 4595 1696 
+L 3334 4704 
+L 2086 1696 
+L 1114 4480 
+L 38 4480 
+L 1920 -250 
+L 3334 2694 
+L 4742 -250 
+L 6630 4480 
+L 5555 4480 
+L 4595 1696 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-cf" d="M 1242 4992 
+L 410 4992 
+L 410 0 
+L 1242 0 
+L 1242 4992 
+z
+M 2310 1792 
+L 2310 0 
+L 3142 0 
+L 3142 1914 
+Q 3142 2278 3033 2531 
+Q 2925 2784 2701 2912 
+Q 2477 3040 2131 3040 
+Q 1786 3040 1549 2873 
+Q 1312 2707 1193 2425 
+Q 1075 2144 1075 1792 
+L 1242 1792 
+Q 1242 1978 1312 2112 
+Q 1382 2246 1516 2320 
+Q 1651 2394 1824 2394 
+Q 2086 2394 2198 2240 
+Q 2310 2086 2310 1792 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-ac" d="M 998 915 
+Q 998 1043 1056 1129 
+Q 1114 1216 1235 1264 
+Q 1357 1312 1549 1312 
+Q 1786 1312 2000 1248 
+Q 2214 1184 2387 1056 
+L 2387 1440 
+Q 2323 1517 2176 1600 
+Q 2029 1683 1814 1740 
+Q 1600 1798 1318 1798 
+Q 768 1798 467 1548 
+Q 166 1299 166 870 
+Q 166 570 310 362 
+Q 454 154 691 45 
+Q 928 -64 1203 -64 
+Q 1472 -64 1718 32 
+Q 1965 128 2121 320 
+Q 2278 512 2278 794 
+L 2176 1178 
+Q 2176 966 2080 816 
+Q 1984 666 1830 586 
+Q 1677 506 1485 506 
+Q 1350 506 1238 554 
+Q 1126 602 1062 694 
+Q 998 787 998 915 
+z
+M 678 2112 
+Q 742 2157 876 2221 
+Q 1011 2285 1196 2329 
+Q 1382 2374 1587 2374 
+Q 1722 2374 1830 2348 
+Q 1939 2323 2019 2265 
+Q 2099 2208 2137 2121 
+Q 2176 2035 2176 1914 
+L 2176 0 
+L 2976 0 
+L 2976 2086 
+Q 2976 2387 2809 2595 
+Q 2643 2803 2348 2912 
+Q 2054 3021 1677 3021 
+Q 1267 3021 934 2909 
+Q 602 2797 371 2675 
+L 678 2112 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-fe" d="M 32 2944 
+L 32 2246 
+L 1850 2246 
+L 1850 2944 
+L 32 2944 
+z
+M 538 3968 
+L 538 0 
+L 1338 0 
+L 1338 3968 
+L 538 3968 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-1" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-de" d="M 410 4992 
+L 410 0 
+L 1242 0 
+L 1242 4992 
+L 410 4992 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-bf" d="M 1798 -64 
+Q 2330 -64 2710 144 
+Q 3091 352 3322 768 
+L 2598 992 
+Q 2470 781 2275 675 
+Q 2080 570 1805 570 
+Q 1562 570 1389 678 
+Q 1216 787 1129 992 
+Q 1043 1197 1043 1491 
+Q 1050 1798 1136 2006 
+Q 1222 2214 1385 2320 
+Q 1549 2426 1792 2426 
+Q 1990 2426 2137 2336 
+Q 2285 2246 2365 2092 
+Q 2445 1939 2445 1722 
+Q 2445 1677 2422 1609 
+Q 2400 1542 2374 1504 
+L 2598 1798 
+L 685 1798 
+L 685 1286 
+L 3322 1286 
+Q 3328 1325 3331 1389 
+Q 3334 1453 3334 1510 
+Q 3334 1984 3155 2320 
+Q 2976 2656 2633 2832 
+Q 2291 3008 1805 3008 
+Q 1318 3008 960 2819 
+Q 602 2630 406 2288 
+Q 211 1946 211 1472 
+Q 211 1005 406 662 
+Q 602 320 960 128 
+Q 1318 -64 1798 -64 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-bd" d="M 2630 4992 
+L 2630 0 
+L 3462 0 
+L 3462 4992 
+L 2630 4992 
+z
+M 211 1472 
+Q 211 986 409 640 
+Q 608 294 934 115 
+Q 1261 -64 1626 -64 
+Q 1997 -64 2281 121 
+Q 2566 307 2729 652 
+Q 2893 998 2893 1472 
+Q 2893 1952 2729 2294 
+Q 2566 2637 2281 2822 
+Q 1997 3008 1626 3008 
+Q 1261 3008 934 2829 
+Q 608 2650 409 2307 
+Q 211 1965 211 1472 
+z
+M 1069 1472 
+Q 1069 1734 1177 1926 
+Q 1286 2118 1472 2220 
+Q 1658 2323 1869 2323 
+Q 2054 2323 2230 2224 
+Q 2406 2125 2518 1933 
+Q 2630 1741 2630 1472 
+Q 2630 1203 2518 1011 
+Q 2406 819 2230 720 
+Q 2054 621 1869 621 
+Q 1658 621 1472 723 
+Q 1286 826 1177 1018 
+Q 1069 1210 1069 1472 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-f3" d="M 1222 2944 
+L 410 2944 
+L 410 0 
+L 1222 0 
+L 1222 2944 
+z
+M 2086 2080 
+L 2464 2784 
+Q 2374 2899 2230 2956 
+Q 2086 3014 1926 3014 
+Q 1696 3014 1478 2851 
+Q 1261 2688 1126 2416 
+Q 992 2144 992 1792 
+L 1222 1562 
+Q 1222 1773 1276 1923 
+Q 1331 2074 1440 2157 
+Q 1549 2240 1702 2240 
+Q 1830 2240 1916 2198 
+Q 2003 2157 2086 2080 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-f8" d="M 557 1018 
+L 154 499 
+Q 320 339 528 201 
+Q 736 64 995 -19 
+Q 1254 -102 1568 -102 
+Q 2074 -102 2362 144 
+Q 2650 390 2650 832 
+Q 2650 1101 2528 1267 
+Q 2406 1434 2204 1546 
+Q 2003 1658 1766 1747 
+Q 1574 1830 1424 1888 
+Q 1274 1946 1194 2019 
+Q 1114 2093 1114 2189 
+Q 1114 2298 1194 2352 
+Q 1274 2406 1414 2406 
+Q 1626 2406 1846 2297 
+Q 2067 2189 2227 2016 
+L 2592 2528 
+Q 2451 2669 2265 2774 
+Q 2080 2880 1862 2944 
+Q 1645 3008 1395 3008 
+Q 1101 3008 861 2915 
+Q 621 2822 480 2640 
+Q 339 2458 339 2195 
+Q 339 1920 464 1744 
+Q 589 1568 781 1462 
+Q 973 1357 1178 1280 
+Q 1395 1210 1536 1146 
+Q 1677 1082 1750 1002 
+Q 1824 922 1824 806 
+Q 1824 678 1734 604 
+Q 1645 531 1478 531 
+Q 1350 531 1206 582 
+Q 1062 634 902 739 
+Q 742 845 557 1018 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Jost-SemiBold-66"/>
+     <use xlink:href="#Jost-SemiBold-cf" transform="translate(104.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(159.59375 0)"/>
+     <use xlink:href="#Jost-SemiBold-fe" transform="translate(211.6875 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(241.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-de" transform="translate(271.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(296.890625 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(352.390625 0)"/>
+     <use xlink:href="#Jost-SemiBold-bd" transform="translate(404.484375 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(464.6875 0)"/>
+     <use xlink:href="#Jost-SemiBold-f3" transform="translate(520.1875 0)"/>
+     <use xlink:href="#Jost-SemiBold-f8" transform="translate(559.1875 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(603.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-f8" transform="translate(633.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(677 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(732.5 0)"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- What AI exposes -->
+    <g style="fill: #bf5123" transform="translate(181.0944 22.604) scale(0.08 -0.08)">
+     <defs>
+      <path id="Jost-SemiBold-3" d="M 1107 1018 
+L 3475 1018 
+L 3366 1741 
+L 1216 1741 
+L 1107 1018 
+z
+M 2278 3027 
+L 2950 1472 
+L 2938 1242 
+L 3514 0 
+L 4550 0 
+L 2278 4742 
+L 6 0 
+L 1037 0 
+L 1626 1280 
+L 1606 1485 
+L 2278 3027 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-28" d="M 486 4480 
+L 486 0 
+L 1414 0 
+L 1414 4480 
+L 486 4480 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-115" d="M 2202 2944 
+L 1600 2093 
+L 1011 2944 
+L 64 2944 
+L 1165 1517 
+L 0 0 
+L 947 0 
+L 1600 934 
+L 2266 0 
+L 3181 0 
+L 2029 1517 
+L 3117 2944 
+L 2202 2944 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-f1" d="M 1222 -1408 
+L 1222 2944 
+L 390 2944 
+L 390 -1408 
+L 1222 -1408 
+z
+M 3642 1472 
+Q 3642 1978 3443 2326 
+Q 3245 2675 2921 2854 
+Q 2598 3034 2227 3034 
+Q 1850 3034 1571 2842 
+Q 1293 2650 1142 2301 
+Q 992 1952 992 1472 
+Q 992 998 1142 646 
+Q 1293 294 1571 102 
+Q 1850 -90 2227 -90 
+Q 2598 -90 2921 89 
+Q 3245 269 3443 621 
+Q 3642 973 3642 1472 
+z
+M 2784 1472 
+Q 2784 1210 2675 1024 
+Q 2566 838 2384 742 
+Q 2202 646 1984 646 
+Q 1798 646 1622 739 
+Q 1446 832 1334 1017 
+Q 1222 1203 1222 1472 
+Q 1222 1741 1334 1926 
+Q 1446 2112 1622 2205 
+Q 1798 2298 1984 2298 
+Q 2202 2298 2384 2202 
+Q 2566 2106 2675 1920 
+Q 2784 1734 2784 1472 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-e8" d="M 211 1472 
+Q 211 1018 425 669 
+Q 640 320 1008 128 
+Q 1376 -64 1843 -64 
+Q 2310 -64 2678 128 
+Q 3046 320 3260 669 
+Q 3475 1018 3475 1472 
+Q 3475 1933 3260 2278 
+Q 3046 2624 2678 2816 
+Q 2310 3008 1843 3008 
+Q 1376 3008 1008 2816 
+Q 640 2624 425 2278 
+Q 211 1933 211 1472 
+z
+M 1056 1472 
+Q 1056 1722 1161 1914 
+Q 1267 2106 1446 2208 
+Q 1626 2310 1843 2310 
+Q 2061 2310 2240 2208 
+Q 2419 2106 2524 1914 
+Q 2630 1722 2630 1472 
+Q 2630 1222 2524 1033 
+Q 2419 845 2240 739 
+Q 2061 634 1843 634 
+Q 1626 634 1446 739 
+Q 1267 845 1161 1033 
+Q 1056 1222 1056 1472 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Jost-SemiBold-66"/>
+     <use xlink:href="#Jost-SemiBold-cf" transform="translate(104.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(159.59375 0)"/>
+     <use xlink:href="#Jost-SemiBold-fe" transform="translate(211.6875 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(241.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-3" transform="translate(271.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-28" transform="translate(342.1875 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(371.78125 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(401.78125 0)"/>
+     <use xlink:href="#Jost-SemiBold-115" transform="translate(455.78125 0)"/>
+     <use xlink:href="#Jost-SemiBold-f1" transform="translate(505.484375 0)"/>
+     <use xlink:href="#Jost-SemiBold-e8" transform="translate(565.6875 0)"/>
+     <use xlink:href="#Jost-SemiBold-f8" transform="translate(623.28125 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(667.1875 0)"/>
+     <use xlink:href="#Jost-SemiBold-f8" transform="translate(722.6875 0)"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- Data quality -->
+    <g style="fill: #1e293b" transform="translate(11.3184 63.668) scale(0.08 -0.08)">
+     <defs>
+      <path id="Jost-SemiBold-14" d="M 486 4480 
+L 486 0 
+L 1421 0 
+L 1421 4480 
+L 486 4480 
+z
+M 2010 0 
+Q 2714 0 3242 275 
+Q 3770 550 4064 1052 
+Q 4358 1555 4358 2240 
+Q 4358 2925 4064 3427 
+Q 3770 3930 3242 4205 
+Q 2714 4480 2010 4480 
+L 1075 4480 
+L 1075 3648 
+L 1978 3648 
+Q 2272 3648 2534 3568 
+Q 2797 3488 2995 3315 
+Q 3194 3142 3306 2876 
+Q 3418 2611 3418 2240 
+Q 3418 1869 3306 1603 
+Q 3194 1338 2995 1165 
+Q 2797 992 2534 912 
+Q 2272 832 1978 832 
+L 1075 832 
+L 1075 0 
+L 2010 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-f2" d="M 2630 -1408 
+L 3462 -1408 
+L 3462 2944 
+L 2630 2944 
+L 2630 -1408 
+z
+M 211 1472 
+Q 211 973 409 621 
+Q 608 269 934 89 
+Q 1261 -90 1626 -90 
+Q 2016 -90 2291 102 
+Q 2566 294 2713 646 
+Q 2861 998 2861 1472 
+Q 2861 1952 2713 2301 
+Q 2566 2650 2291 2842 
+Q 2016 3034 1626 3034 
+Q 1261 3034 934 2854 
+Q 608 2675 409 2326 
+Q 211 1978 211 1472 
+z
+M 1069 1472 
+Q 1069 1734 1177 1920 
+Q 1286 2106 1472 2202 
+Q 1658 2298 1869 2298 
+Q 2054 2298 2230 2205 
+Q 2406 2112 2518 1926 
+Q 2630 1741 2630 1472 
+Q 2630 1203 2518 1017 
+Q 2406 832 2230 739 
+Q 2054 646 1869 646 
+Q 1658 646 1472 742 
+Q 1286 838 1177 1024 
+Q 1069 1210 1069 1472 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-102" d="M 1267 1152 
+L 1267 2944 
+L 410 2944 
+L 410 1062 
+Q 410 538 669 237 
+Q 928 -64 1453 -64 
+Q 1766 -64 1984 67 
+Q 2202 198 2342 448 
+L 2342 0 
+L 3168 0 
+L 3168 2944 
+L 2342 2944 
+L 2342 1152 
+Q 2342 966 2268 832 
+Q 2195 698 2064 624 
+Q 1933 550 1754 550 
+Q 1498 550 1382 707 
+Q 1267 864 1267 1152 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-d1" d="M 371 4083 
+Q 371 3885 518 3750 
+Q 666 3616 870 3616 
+Q 1075 3616 1219 3750 
+Q 1363 3885 1363 4083 
+Q 1363 4288 1219 4419 
+Q 1075 4550 870 4550 
+Q 666 4550 518 4419 
+Q 371 4288 371 4083 
+z
+M 461 2944 
+L 461 0 
+L 1267 0 
+L 1267 2944 
+L 461 2944 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-116" d="M 3213 2944 
+L 2349 2944 
+L 1421 614 
+L 1830 602 
+L 883 2944 
+L -38 2944 
+L 1184 294 
+L 442 -1408 
+L 1293 -1408 
+L 3213 2944 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Jost-SemiBold-14"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(71.59375 0)"/>
+     <use xlink:href="#Jost-SemiBold-fe" transform="translate(123.6875 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(153.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(205.1875 0)"/>
+     <use xlink:href="#Jost-SemiBold-f2" transform="translate(235.1875 0)"/>
+     <use xlink:href="#Jost-SemiBold-102" transform="translate(295.390625 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(351.296875 0)"/>
+     <use xlink:href="#Jost-SemiBold-de" transform="translate(403.390625 0)"/>
+     <use xlink:href="#Jost-SemiBold-d1" transform="translate(429.1875 0)"/>
+     <use xlink:href="#Jost-SemiBold-fe" transform="translate(456.28125 0)"/>
+     <use xlink:href="#Jost-SemiBold-116" transform="translate(485.6875 0)"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- Aggregated -->
+    <g style="fill: #1e293b" transform="translate(83.75616 52.340544) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-1" d="M 352 0 
+Q 314 0 298 29 
+Q 282 58 294 109 
+L 1952 4659 
+Q 1971 4704 1996 4726 
+Q 2022 4749 2080 4749 
+L 2579 4749 
+Q 2694 4749 2726 4653 
+L 4365 109 
+Q 4378 70 4362 35 
+Q 4346 0 4301 0 
+L 3846 0 
+Q 3770 0 3744 64 
+L 3302 1306 
+Q 3290 1331 3277 1344 
+Q 3264 1357 3226 1357 
+L 1363 1357 
+Q 1306 1357 1286 1306 
+L 832 58 
+Q 826 32 803 16 
+Q 781 0 736 0 
+L 352 0 
+L 352 0 
+z
+M 3059 1843 
+Q 3136 1843 3110 1926 
+L 2342 4032 
+Q 2317 4090 2294 4090 
+Q 2272 4090 2253 4032 
+L 1472 1914 
+Q 1440 1843 1510 1843 
+L 3059 1843 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-131" d="M 3558 3450 
+Q 3622 3450 3651 3424 
+Q 3680 3398 3680 3347 
+L 3680 3123 
+Q 3680 3066 3651 3034 
+Q 3622 3002 3552 3008 
+Q 3450 3008 3373 2995 
+Q 3296 2982 3219 2950 
+Q 3066 2893 3091 2803 
+Q 3123 2733 3161 2633 
+Q 3200 2534 3200 2368 
+Q 3200 2086 3053 1852 
+Q 2906 1619 2595 1478 
+Q 2285 1338 1811 1338 
+Q 1485 1338 1299 1299 
+Q 1114 1261 1037 1197 
+Q 960 1133 960 1062 
+Q 960 960 1097 915 
+Q 1235 870 1542 851 
+L 2368 806 
+Q 2931 774 3193 537 
+Q 3456 301 3456 -83 
+Q 3456 -563 3030 -841 
+Q 2605 -1120 1818 -1120 
+Q 1005 -1120 579 -886 
+Q 154 -653 154 -218 
+Q 154 6 310 185 
+Q 467 365 755 506 
+Q 826 538 755 576 
+Q 614 640 537 733 
+Q 461 826 461 954 
+Q 461 1043 518 1132 
+Q 576 1222 688 1299 
+Q 800 1376 960 1434 
+Q 998 1446 998 1465 
+Q 998 1485 966 1510 
+Q 685 1651 550 1862 
+Q 416 2074 416 2368 
+Q 416 2867 793 3155 
+Q 1171 3443 1862 3443 
+Q 2195 3443 2428 3366 
+Q 2662 3290 2822 3155 
+Q 2861 3123 2893 3123 
+Q 2925 3123 2957 3155 
+Q 3034 3226 3130 3293 
+Q 3226 3360 3338 3405 
+Q 3450 3450 3558 3450 
+L 3558 3450 
+z
+M 1811 1677 
+Q 2259 1677 2476 1859 
+Q 2694 2042 2694 2374 
+Q 2694 2714 2476 2909 
+Q 2259 3104 1811 3104 
+Q 1382 3104 1148 2909 
+Q 915 2714 915 2374 
+Q 915 2042 1148 1859 
+Q 1382 1677 1811 1677 
+L 1811 1677 
+z
+M 1248 416 
+Q 1133 422 992 348 
+Q 851 275 742 147 
+Q 634 19 634 -154 
+Q 634 -352 771 -496 
+Q 909 -640 1187 -713 
+Q 1466 -787 1875 -787 
+Q 2406 -787 2681 -630 
+Q 2957 -474 2957 -147 
+Q 2957 64 2813 198 
+Q 2669 333 2317 352 
+L 1248 416 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-191" d="M 582 0 
+Q 538 0 515 22 
+Q 493 45 493 83 
+L 493 3309 
+Q 493 3392 563 3392 
+L 934 3392 
+Q 1005 3392 1005 3322 
+L 1005 2906 
+Q 1005 2867 1024 2860 
+Q 1043 2854 1075 2886 
+Q 1242 3085 1405 3209 
+Q 1568 3334 1734 3395 
+Q 1901 3456 2067 3456 
+Q 2291 3456 2291 3373 
+L 2291 2989 
+Q 2291 2925 2234 2938 
+Q 2176 2944 2102 2950 
+Q 2029 2957 1946 2957 
+Q 1805 2957 1645 2896 
+Q 1485 2835 1347 2726 
+Q 1210 2618 1120 2483 
+Q 1030 2349 1030 2214 
+L 1030 96 
+Q 1030 0 934 0 
+L 582 0 
+L 582 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-118" d="M 851 1485 
+Q 851 1171 1001 912 
+Q 1152 653 1405 499 
+Q 1658 346 1971 346 
+Q 2291 346 2540 477 
+Q 2790 608 2970 877 
+Q 2995 902 3011 905 
+Q 3027 909 3059 896 
+L 3328 762 
+Q 3386 730 3341 672 
+Q 3168 416 2960 253 
+Q 2752 90 2496 13 
+Q 2240 -64 1920 -64 
+Q 1446 -64 1081 153 
+Q 717 371 505 761 
+Q 294 1152 294 1664 
+Q 294 2221 508 2621 
+Q 723 3021 1091 3238 
+Q 1459 3456 1914 3456 
+Q 2381 3456 2726 3251 
+Q 3072 3046 3264 2656 
+Q 3456 2266 3456 1715 
+Q 3456 1670 3446 1625 
+Q 3437 1581 3360 1581 
+L 909 1581 
+Q 883 1581 867 1552 
+Q 851 1523 851 1485 
+L 851 1485 
+z
+M 2810 1933 
+Q 2880 1933 2899 1949 
+Q 2918 1965 2918 2022 
+Q 2918 2298 2800 2538 
+Q 2682 2778 2461 2925 
+Q 2240 3072 1926 3072 
+Q 1581 3072 1344 2909 
+Q 1107 2746 985 2483 
+Q 864 2221 864 1933 
+L 2810 1933 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-ed" d="M 2445 410 
+Q 2208 179 1929 57 
+Q 1651 -64 1312 -64 
+Q 813 -64 525 192 
+Q 237 448 237 864 
+Q 237 1203 432 1449 
+Q 627 1696 1001 1840 
+Q 1376 1984 1926 2016 
+L 2426 2054 
+Q 2470 2061 2499 2080 
+Q 2528 2099 2528 2150 
+L 2528 2323 
+Q 2528 2669 2317 2870 
+Q 2106 3072 1734 3072 
+Q 1459 3072 1228 2944 
+Q 998 2816 819 2560 
+Q 800 2528 781 2518 
+Q 762 2509 723 2522 
+L 384 2637 
+Q 358 2650 352 2669 
+Q 346 2688 371 2739 
+Q 557 3072 909 3264 
+Q 1261 3456 1760 3456 
+Q 2189 3456 2473 3325 
+Q 2758 3194 2905 2947 
+Q 3053 2701 3053 2362 
+L 3053 96 
+Q 3053 38 3030 19 
+Q 3008 0 2963 0 
+L 2637 0 
+Q 2598 0 2576 29 
+Q 2554 58 2554 102 
+L 2541 397 
+Q 2528 486 2445 410 
+L 2445 410 
+z
+M 2528 1626 
+Q 2528 1734 2438 1728 
+L 2016 1690 
+Q 1722 1677 1491 1616 
+Q 1261 1555 1101 1459 
+Q 941 1363 857 1232 
+Q 774 1101 774 928 
+Q 774 646 969 489 
+Q 1165 333 1498 333 
+Q 1702 333 1891 406 
+Q 2080 480 2227 595 
+Q 2368 717 2448 845 
+Q 2528 973 2528 1094 
+L 2528 1626 
+L 2528 1626 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-1a5" d="M 1389 2989 
+Q 1338 2989 1338 2938 
+L 1338 909 
+Q 1338 608 1440 505 
+Q 1542 403 1747 403 
+L 2189 403 
+Q 2221 403 2240 387 
+Q 2259 371 2259 333 
+L 2253 115 
+Q 2253 51 2176 32 
+Q 2112 19 1993 12 
+Q 1875 6 1763 3 
+Q 1651 0 1574 0 
+Q 1171 0 985 189 
+Q 800 378 800 787 
+L 800 2925 
+Q 800 2989 736 2989 
+L 224 2989 
+Q 154 2989 154 3059 
+L 154 3328 
+Q 154 3392 218 3392 
+L 762 3392 
+Q 806 3392 806 3443 
+L 877 4461 
+Q 883 4544 947 4544 
+L 1267 4544 
+Q 1344 4544 1344 4454 
+L 1344 3443 
+Q 1344 3392 1395 3392 
+L 2202 3392 
+Q 2272 3392 2272 3334 
+L 2272 3059 
+Q 2272 2989 2202 2989 
+L 1389 2989 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-110" d="M 2906 0 
+Q 2861 0 2838 22 
+Q 2816 45 2816 90 
+L 2816 358 
+Q 2816 410 2793 416 
+Q 2771 422 2733 384 
+Q 2662 320 2531 211 
+Q 2400 102 2201 19 
+Q 2003 -64 1728 -64 
+Q 1325 -64 1005 128 
+Q 685 320 496 701 
+Q 307 1082 307 1645 
+Q 307 2189 496 2595 
+Q 685 3002 1027 3229 
+Q 1370 3456 1805 3456 
+Q 2118 3456 2329 3353 
+Q 2541 3251 2701 3117 
+Q 2758 3072 2780 3081 
+Q 2803 3091 2803 3162 
+L 2803 4666 
+Q 2803 4749 2874 4749 
+L 3264 4749 
+Q 3334 4749 3334 4666 
+L 3334 102 
+Q 3334 45 3315 22 
+Q 3296 0 3232 0 
+L 2906 0 
+L 2906 0 
+z
+M 2797 2643 
+Q 2598 2842 2393 2950 
+Q 2189 3059 1933 3059 
+Q 1626 3059 1379 2902 
+Q 1133 2746 995 2432 
+Q 858 2118 858 1664 
+Q 858 1197 998 899 
+Q 1139 602 1376 464 
+Q 1613 326 1894 326 
+Q 2157 326 2358 448 
+Q 2560 570 2678 749 
+Q 2797 928 2797 1101 
+L 2797 2643 
+L 2797 2643 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-1"/>
+     <use xlink:href="#LibreFranklin-Regular-131" transform="translate(72.703125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-131" transform="translate(132.90625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-191" transform="translate(193.109375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(230.109375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-131" transform="translate(288.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(347.109375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(400.609375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(438.015625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(496.109375 0)"/>
+    </g>
+    <!-- dashboards and -->
+    <g style="fill: #1e293b" transform="translate(83.75616 63.559914) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-199" d="M 2528 2643 
+Q 2400 2835 2169 2956 
+Q 1939 3078 1619 3078 
+Q 1274 3078 1046 2931 
+Q 819 2784 819 2534 
+Q 819 2400 921 2281 
+Q 1024 2163 1338 2061 
+L 2150 1818 
+Q 2592 1696 2787 1465 
+Q 2982 1235 2982 934 
+Q 2982 634 2803 410 
+Q 2624 186 2310 61 
+Q 1997 -64 1600 -64 
+Q 1094 -64 716 137 
+Q 339 339 179 640 
+Q 160 672 160 697 
+Q 160 723 192 742 
+L 442 883 
+Q 474 902 499 899 
+Q 525 896 538 877 
+Q 646 710 790 588 
+Q 934 467 1136 396 
+Q 1338 326 1606 326 
+Q 1850 333 2048 397 
+Q 2246 461 2361 585 
+Q 2477 710 2477 877 
+Q 2477 1050 2336 1174 
+Q 2195 1299 1850 1395 
+L 1190 1581 
+Q 710 1709 515 1926 
+Q 320 2144 314 2438 
+Q 314 2746 480 2973 
+Q 646 3200 944 3328 
+Q 1242 3456 1626 3456 
+Q 2054 3456 2390 3293 
+Q 2726 3130 2899 2861 
+Q 2918 2835 2918 2812 
+Q 2918 2790 2893 2771 
+L 2624 2624 
+Q 2598 2611 2576 2614 
+Q 2554 2618 2528 2643 
+L 2528 2643 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-139" d="M 582 0 
+Q 499 0 499 83 
+L 499 4666 
+Q 499 4749 570 4749 
+L 947 4749 
+Q 1018 4749 1018 4672 
+L 1018 2963 
+Q 1018 2931 1030 2924 
+Q 1043 2918 1075 2944 
+Q 1299 3117 1488 3232 
+Q 1677 3347 1859 3401 
+Q 2042 3456 2259 3456 
+Q 2758 3456 3020 3190 
+Q 3283 2925 3283 2483 
+L 3283 102 
+Q 3283 0 3187 0 
+L 2829 0 
+Q 2784 0 2765 22 
+Q 2746 45 2746 83 
+L 2746 2368 
+Q 2746 2682 2586 2858 
+Q 2426 3034 2080 3034 
+Q 1894 3034 1731 2973 
+Q 1568 2912 1401 2800 
+Q 1235 2688 1037 2515 
+L 1037 96 
+Q 1037 0 934 0 
+L 582 0 
+L 582 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-108" d="M 595 0 
+Q 538 0 515 25 
+Q 493 51 493 102 
+L 493 4659 
+Q 493 4749 570 4749 
+L 966 4749 
+Q 1030 4749 1030 4659 
+L 1030 3091 
+Q 1030 3021 1056 3017 
+Q 1082 3014 1126 3053 
+Q 1184 3110 1315 3206 
+Q 1446 3302 1654 3379 
+Q 1862 3456 2150 3456 
+Q 2618 3456 2918 3225 
+Q 3219 2995 3369 2601 
+Q 3520 2208 3520 1715 
+Q 3520 896 3136 416 
+Q 2752 -64 2061 -64 
+Q 1766 -64 1558 25 
+Q 1350 115 1216 236 
+Q 1082 358 1018 442 
+Q 992 474 973 467 
+Q 954 461 947 422 
+L 915 102 
+Q 902 0 800 0 
+L 595 0 
+z
+M 1030 1146 
+Q 1030 915 1161 726 
+Q 1293 538 1504 429 
+Q 1715 320 1946 320 
+Q 2234 320 2464 464 
+Q 2694 608 2828 915 
+Q 2963 1222 2963 1702 
+Q 2963 2355 2713 2710 
+Q 2464 3066 1990 3066 
+Q 1690 3066 1443 2928 
+Q 1197 2790 1030 2592 
+L 1030 1146 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-16b" d="M 1914 -64 
+Q 1434 -64 1066 157 
+Q 698 378 496 771 
+Q 294 1165 294 1677 
+Q 294 2208 502 2608 
+Q 710 3008 1075 3232 
+Q 1440 3456 1920 3456 
+Q 2406 3456 2768 3229 
+Q 3130 3002 3331 2602 
+Q 3533 2202 3533 1683 
+Q 3533 1171 3328 777 
+Q 3123 384 2761 160 
+Q 2400 -64 1914 -64 
+L 1914 -64 
+z
+M 1926 339 
+Q 2259 339 2496 502 
+Q 2733 666 2857 970 
+Q 2982 1274 2982 1696 
+Q 2982 2118 2854 2422 
+Q 2726 2726 2489 2892 
+Q 2253 3059 1920 3059 
+Q 1594 3059 1350 2892 
+Q 1107 2726 976 2422 
+Q 845 2118 845 1696 
+Q 845 1280 976 973 
+Q 1107 666 1350 502 
+Q 1594 339 1926 339 
+L 1926 339 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-30d" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-160" d="M 582 0 
+Q 493 0 493 83 
+L 493 3309 
+Q 493 3392 563 3392 
+L 947 3392 
+Q 1018 3392 1018 3322 
+L 1018 2950 
+Q 1018 2918 1030 2912 
+Q 1043 2906 1075 2931 
+Q 1286 3098 1468 3216 
+Q 1651 3334 1843 3395 
+Q 2035 3456 2253 3456 
+Q 2752 3456 3017 3187 
+Q 3283 2918 3283 2490 
+L 3283 102 
+Q 3283 0 3187 0 
+L 2829 0 
+Q 2784 0 2765 22 
+Q 2746 45 2746 83 
+L 2746 2368 
+Q 2746 2682 2586 2858 
+Q 2426 3034 2080 3034 
+Q 1894 3034 1731 2973 
+Q 1568 2912 1401 2800 
+Q 1235 2688 1030 2515 
+L 1030 96 
+Q 1030 0 934 0 
+L 582 0 
+L 582 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-110"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(59.90625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(114.703125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(165.90625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-108" transform="translate(224.3125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(284.21875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(344.125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-191" transform="translate(398.921875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(435.921875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(495.828125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(547.03125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(568.4375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(623.234375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(681.640625 0)"/>
+    </g>
+    <!-- summaries -->
+    <g style="fill: #1e293b" transform="translate(83.75616 74.177034) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-1ad" d="M 1645 358 
+Q 1920 358 2173 508 
+Q 2426 659 2675 915 
+L 2675 3296 
+Q 2675 3392 2778 3392 
+L 3130 3392 
+Q 3219 3392 3219 3302 
+L 3206 83 
+Q 3206 0 3136 0 
+L 2765 0 
+Q 2694 0 2694 70 
+L 2694 448 
+Q 2694 480 2681 486 
+Q 2669 493 2637 467 
+Q 2285 166 2013 51 
+Q 1741 -64 1472 -64 
+Q 1178 -64 947 57 
+Q 717 179 582 400 
+Q 448 621 448 915 
+L 448 3290 
+Q 448 3392 544 3392 
+L 902 3392 
+Q 986 3392 986 3302 
+L 986 1056 
+Q 986 742 1162 550 
+Q 1338 358 1645 358 
+L 1645 358 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-15e" d="M 582 0 
+Q 493 0 493 83 
+L 493 3309 
+Q 493 3392 563 3392 
+L 947 3392 
+Q 1011 3392 1011 3322 
+L 1011 2950 
+Q 1011 2918 1027 2912 
+Q 1043 2906 1075 2931 
+Q 1280 3098 1456 3216 
+Q 1632 3334 1814 3395 
+Q 1997 3456 2208 3456 
+Q 2586 3456 2813 3283 
+Q 3040 3110 3117 2893 
+Q 3130 2867 3155 2873 
+Q 3181 2880 3206 2906 
+Q 3411 3078 3593 3200 
+Q 3776 3322 3965 3389 
+Q 4154 3456 4365 3456 
+Q 4832 3456 5088 3190 
+Q 5344 2925 5344 2477 
+L 5344 102 
+Q 5344 0 5248 0 
+L 4890 0 
+Q 4845 0 4825 22 
+Q 4806 45 4806 83 
+L 4806 2368 
+Q 4806 2682 4656 2858 
+Q 4506 3034 4186 3034 
+Q 4000 3034 3830 2963 
+Q 3661 2893 3523 2790 
+Q 3386 2688 3277 2598 
+Q 3226 2554 3206 2512 
+Q 3187 2470 3187 2406 
+L 3187 102 
+Q 3187 0 3091 0 
+L 2733 0 
+Q 2694 0 2672 22 
+Q 2650 45 2650 83 
+L 2650 2368 
+Q 2650 2682 2502 2858 
+Q 2355 3034 2035 3034 
+Q 1766 3034 1542 2906 
+Q 1318 2778 1030 2515 
+L 1030 96 
+Q 1030 0 934 0 
+L 582 0 
+L 582 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-13e" d="M 1030 109 
+Q 1030 45 1008 22 
+Q 986 0 915 0 
+L 589 0 
+Q 531 0 512 19 
+Q 493 38 493 90 
+L 493 3302 
+Q 493 3392 570 3392 
+L 960 3392 
+Q 1030 3392 1030 3309 
+L 1030 109 
+z
+M 1056 4122 
+Q 1056 4000 941 4000 
+L 570 4000 
+Q 512 4000 493 4029 
+Q 474 4058 474 4109 
+L 474 4646 
+Q 474 4749 563 4749 
+L 966 4749 
+Q 1056 4749 1056 4653 
+L 1056 4122 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-199"/>
+     <use xlink:href="#LibreFranklin-Regular-1ad" transform="translate(51.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-15e" transform="translate(109.109375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-15e" transform="translate(199.703125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(290.296875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-191" transform="translate(345.09375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-13e" transform="translate(383.390625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(407.296875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(465.390625 0)"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- Raw data with -->
+    <g style="fill: #1e293b" transform="translate(185.62176 58.251354) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-a5" d="M 4013 122 
+Q 4032 77 4009 38 
+Q 3987 0 3942 0 
+L 3475 0 
+Q 3405 0 3373 77 
+L 2547 2093 
+Q 2515 2163 2394 2163 
+L 1312 2163 
+Q 1267 2163 1251 2144 
+Q 1235 2125 1235 2093 
+L 1235 102 
+Q 1235 0 1126 0 
+L 710 0 
+Q 659 0 640 22 
+Q 621 45 621 83 
+L 621 4659 
+Q 621 4749 698 4749 
+L 2483 4749 
+Q 3238 4749 3657 4438 
+Q 4077 4128 4077 3520 
+Q 4077 3155 3936 2902 
+Q 3795 2650 3580 2499 
+Q 3366 2349 3142 2278 
+Q 3091 2272 3117 2214 
+L 4013 122 
+L 4013 122 
+z
+M 2304 2611 
+Q 2867 2611 3152 2816 
+Q 3437 3021 3437 3462 
+Q 3437 3891 3184 4096 
+Q 2931 4301 2451 4301 
+L 1325 4301 
+Q 1235 4301 1235 4230 
+L 1235 2694 
+Q 1235 2611 1293 2611 
+L 2304 2611 
+L 2304 2611 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-1c5" d="M 4832 3392 
+Q 4870 3392 4889 3363 
+Q 4909 3334 4896 3296 
+L 3917 83 
+Q 3904 38 3875 19 
+Q 3846 0 3795 0 
+L 3488 0 
+Q 3379 0 3354 83 
+L 2592 2477 
+Q 2566 2534 2547 2534 
+Q 2528 2534 2515 2477 
+L 1792 83 
+Q 1779 38 1750 19 
+Q 1722 0 1670 0 
+L 1344 0 
+Q 1242 0 1210 83 
+L 198 3296 
+Q 192 3334 211 3363 
+Q 230 3392 275 3392 
+L 653 3392 
+Q 691 3392 716 3376 
+Q 742 3360 755 3322 
+L 1517 832 
+Q 1536 768 1561 771 
+Q 1587 774 1613 838 
+L 2368 3328 
+Q 2381 3360 2403 3376 
+Q 2426 3392 2458 3392 
+L 2758 3392 
+Q 2797 3392 2822 3376 
+Q 2848 3360 2854 3322 
+L 3642 832 
+Q 3661 768 3686 771 
+Q 3712 774 3731 838 
+L 4467 3322 
+Q 4486 3360 4512 3376 
+Q 4538 3392 4576 3392 
+L 4832 3392 
+L 4832 3392 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-a5"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(69.59375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1c5" transform="translate(123.09375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(202.6875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(224.09375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(284 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(337.5 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(376.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(431 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1c5" transform="translate(452.40625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-13e" transform="translate(532 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(555.90625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(594.609375 0)"/>
+    </g>
+    <!-- inconsistent schemas -->
+    <g style="fill: #1e293b" transform="translate(185.62176 68.868474) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-109" d="M 1901 3456 
+Q 2234 3456 2486 3350 
+Q 2739 3245 2921 3062 
+Q 3104 2880 3226 2662 
+Q 3264 2586 3194 2566 
+L 2842 2483 
+Q 2797 2464 2758 2522 
+Q 2630 2707 2505 2822 
+Q 2381 2938 2240 2998 
+Q 2099 3059 1933 3059 
+Q 1606 3059 1360 2896 
+Q 1114 2733 979 2425 
+Q 845 2118 845 1696 
+Q 845 1267 982 960 
+Q 1120 653 1366 493 
+Q 1613 333 1946 333 
+Q 2253 333 2477 486 
+Q 2701 640 2886 934 
+Q 2906 966 2922 969 
+Q 2938 973 2970 960 
+L 3245 858 
+Q 3290 838 3270 774 
+Q 3174 608 3046 454 
+Q 2918 301 2748 185 
+Q 2579 70 2368 3 
+Q 2157 -64 1901 -64 
+Q 1427 -64 1065 157 
+Q 704 378 499 771 
+Q 294 1165 294 1683 
+Q 294 2208 502 2605 
+Q 710 3002 1072 3229 
+Q 1434 3456 1901 3456 
+L 1901 3456 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-13e"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(23.90625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-109" transform="translate(82.3125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(135.8125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(195.71875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(254.125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-13e" transform="translate(305.328125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(329.234375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(379.140625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(416.546875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(474.640625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(531.75 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(570.453125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(591.859375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-109" transform="translate(643.0625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(697.265625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(755.671875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-15e" transform="translate(813.765625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(904.359375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(959.15625 0)"/>
+    </g>
+   </g>
+   <g id="patch_12">
+    <path d="M 161.85312 60.888 
+Q 168.64416 60.888 174.484871 60.888 
+" clip-path="url(#p014477253d)" style="fill: none; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 171.684871 59.488 
+L 174.484871 60.888 
+L 171.684871 62.288 
+z
+" clip-path="url(#p014477253d)" style="fill: #e26029; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <!-- Governance -->
+    <g style="fill: #1e293b" transform="translate(11.3184 114.644) scale(0.08 -0.08)">
+     <defs>
+      <path id="Jost-SemiBold-21" d="M 2662 1664 
+L 3949 1664 
+Q 3891 1459 3782 1286 
+Q 3674 1114 3517 979 
+Q 3360 845 3142 771 
+Q 2925 698 2650 698 
+Q 2234 698 1904 890 
+Q 1574 1082 1382 1430 
+Q 1190 1779 1190 2240 
+Q 1190 2707 1385 3046 
+Q 1581 3386 1913 3568 
+Q 2246 3750 2650 3750 
+Q 3078 3750 3376 3568 
+Q 3674 3386 3840 3091 
+L 4621 3546 
+Q 4416 3859 4131 4086 
+Q 3846 4314 3478 4442 
+Q 3110 4570 2650 4570 
+Q 2131 4570 1689 4403 
+Q 1248 4237 921 3929 
+Q 595 3622 412 3190 
+Q 230 2758 230 2240 
+Q 230 1722 406 1286 
+Q 582 851 905 537 
+Q 1229 224 1667 51 
+Q 2106 -122 2624 -122 
+Q 3174 -122 3603 76 
+Q 4032 275 4323 624 
+Q 4614 973 4752 1427 
+Q 4890 1882 4870 2394 
+L 2662 2394 
+L 2662 1664 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-10d" d="M -13 2944 
+L 1600 -307 
+L 3213 2944 
+L 2323 2944 
+L 1600 1171 
+L 877 2944 
+L -13 2944 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-e3" d="M 2310 1792 
+L 2310 0 
+L 3168 0 
+L 3168 1882 
+Q 3168 2413 2912 2710 
+Q 2656 3008 2131 3008 
+Q 1818 3008 1597 2877 
+Q 1376 2746 1242 2496 
+L 1242 2944 
+L 410 2944 
+L 410 0 
+L 1242 0 
+L 1242 1792 
+Q 1242 1978 1312 2112 
+Q 1382 2246 1516 2320 
+Q 1651 2394 1824 2394 
+Q 2080 2394 2195 2240 
+Q 2310 2086 2310 1792 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-b7" d="M 1037 1472 
+Q 1037 1722 1152 1914 
+Q 1267 2106 1462 2218 
+Q 1658 2330 1894 2330 
+Q 2074 2330 2253 2272 
+Q 2432 2214 2582 2108 
+Q 2733 2003 2810 1862 
+L 2810 2714 
+Q 2656 2848 2409 2928 
+Q 2163 3008 1837 3008 
+Q 1370 3008 995 2816 
+Q 621 2624 406 2278 
+Q 192 1933 192 1472 
+Q 192 1018 406 669 
+Q 621 320 995 128 
+Q 1370 -64 1837 -64 
+Q 2163 -64 2409 16 
+Q 2656 96 2810 237 
+L 2810 1088 
+Q 2733 947 2589 841 
+Q 2445 736 2265 675 
+Q 2086 614 1894 614 
+Q 1658 614 1462 723 
+Q 1267 832 1152 1024 
+Q 1037 1216 1037 1472 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Jost-SemiBold-21"/>
+     <use xlink:href="#Jost-SemiBold-e8" transform="translate(80.203125 0)"/>
+     <use xlink:href="#Jost-SemiBold-10d" transform="translate(136.296875 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(184.796875 0)"/>
+     <use xlink:href="#Jost-SemiBold-f3" transform="translate(240.296875 0)"/>
+     <use xlink:href="#Jost-SemiBold-e3" transform="translate(279.296875 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(335.203125 0)"/>
+     <use xlink:href="#Jost-SemiBold-e3" transform="translate(387.296875 0)"/>
+     <use xlink:href="#Jost-SemiBold-b7" transform="translate(443.203125 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(492.109375 0)"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <!-- Assumed to be in -->
+    <g style="fill: #1e293b" transform="translate(83.75616 109.227354) scale(0.073 -0.073)">
+     <use xlink:href="#LibreFranklin-Regular-1"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(69.296875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(120.5 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1ad" transform="translate(171.703125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-15e" transform="translate(229.609375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(320.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(378.296875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(438.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(459.609375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(497.015625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(556.921875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-108" transform="translate(578.328125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(638.234375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(696.328125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-13e" transform="translate(717.734375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(741.640625 0)"/>
+    </g>
+    <!-- place -->
+    <g style="fill: #1e293b" transform="translate(83.75616 119.278724) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-18e" d="M 934 3392 
+Q 1024 3392 1024 3296 
+L 1024 3027 
+Q 1024 2976 1046 2973 
+Q 1069 2970 1107 3002 
+Q 1178 3078 1299 3184 
+Q 1421 3290 1616 3373 
+Q 1811 3456 2112 3456 
+Q 2502 3456 2819 3267 
+Q 3136 3078 3325 2700 
+Q 3514 2323 3514 1747 
+Q 3514 1171 3328 768 
+Q 3142 365 2812 150 
+Q 2483 -64 2042 -64 
+Q 1747 -64 1520 29 
+Q 1293 122 1133 256 
+Q 1075 307 1052 297 
+Q 1030 288 1030 218 
+L 1030 -973 
+Q 1030 -1056 960 -1056 
+L 563 -1056 
+Q 493 -1056 493 -973 
+L 493 3290 
+Q 493 3347 515 3369 
+Q 538 3392 595 3392 
+L 934 3392 
+L 934 3392 
+z
+M 1030 749 
+Q 1229 557 1437 441 
+Q 1645 326 1901 326 
+Q 2208 326 2448 486 
+Q 2688 646 2825 960 
+Q 2963 1274 2963 1741 
+Q 2963 2208 2822 2502 
+Q 2682 2797 2448 2931 
+Q 2214 3066 1933 3066 
+Q 1670 3066 1465 2950 
+Q 1261 2835 1145 2665 
+Q 1030 2496 1030 2330 
+L 1030 749 
+L 1030 749 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-155" d="M 1037 109 
+Q 1037 45 1011 22 
+Q 986 0 922 0 
+L 589 0 
+Q 493 0 493 90 
+L 499 4659 
+Q 499 4749 576 4749 
+L 960 4749 
+Q 1037 4749 1037 4666 
+L 1037 109 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-18e"/>
+     <use xlink:href="#LibreFranklin-Regular-155" transform="translate(59.703125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(83.609375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-109" transform="translate(138.40625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(191.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <!-- Gaps in how data is -->
+    <g style="fill: #1e293b" transform="translate(185.62176 108.698104) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-47" d="M 2400 -64 
+Q 1786 -64 1338 227 
+Q 890 518 653 1059 
+Q 416 1600 416 2355 
+Q 416 3130 665 3680 
+Q 915 4230 1369 4521 
+Q 1824 4813 2426 4813 
+Q 2874 4813 3248 4633 
+Q 3622 4454 3868 4160 
+Q 4115 3866 4166 3533 
+Q 4173 3482 4163 3462 
+Q 4154 3443 4115 3430 
+L 3654 3360 
+Q 3622 3354 3606 3370 
+Q 3590 3386 3584 3424 
+Q 3539 3680 3379 3888 
+Q 3219 4096 2972 4221 
+Q 2726 4346 2419 4346 
+Q 1984 4346 1677 4125 
+Q 1370 3904 1213 3465 
+Q 1056 3027 1056 2394 
+Q 1056 1728 1213 1283 
+Q 1370 838 1680 620 
+Q 1990 403 2432 403 
+Q 2746 403 2976 508 
+Q 3206 614 3360 790 
+Q 3514 966 3597 1168 
+Q 3680 1370 3686 1562 
+L 3693 1946 
+Q 3706 2010 3629 2010 
+L 2586 2010 
+Q 2547 2010 2531 2026 
+Q 2515 2042 2515 2080 
+L 2515 2355 
+Q 2515 2413 2579 2413 
+L 4166 2413 
+Q 4211 2413 4236 2390 
+Q 4262 2368 4262 2330 
+L 4262 83 
+Q 4262 38 4243 19 
+Q 4224 0 4186 0 
+L 4038 0 
+Q 3994 0 3965 13 
+Q 3936 26 3923 77 
+L 3853 672 
+Q 3846 698 3830 698 
+Q 3814 698 3795 666 
+Q 3674 474 3488 307 
+Q 3302 141 3033 38 
+Q 2765 -64 2400 -64 
+L 2400 -64 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-47"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(73.90625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-18e" transform="translate(128.703125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(188.40625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(239.609375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-13e" transform="translate(261.015625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(284.921875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(343.328125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(364.734375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(423.140625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1c5" transform="translate(481.25 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(560.84375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(582.25 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(642.15625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(695.65625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(734.359375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(789.15625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-13e" transform="translate(810.5625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(834.46875 0)"/>
+    </g>
+    <!-- governed -->
+    <g style="fill: #1e293b" transform="translate(185.62176 119.242224) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-1c4" d="M 3251 3392 
+Q 3296 3392 3315 3363 
+Q 3334 3334 3315 3296 
+L 2016 96 
+Q 1984 0 1869 0 
+L 1638 0 
+Q 1517 0 1478 90 
+L 186 3296 
+Q 173 3334 192 3363 
+Q 211 3392 256 3392 
+L 653 3392 
+Q 691 3392 716 3376 
+Q 742 3360 755 3322 
+L 1760 806 
+Q 1805 685 1862 813 
+L 2861 3322 
+Q 2874 3360 2896 3376 
+Q 2918 3392 2957 3392 
+L 3251 3392 
+L 3251 3392 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-131"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(58.40625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1c4" transform="translate(115.71875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(167.828125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-191" transform="translate(225.921875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(264.21875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(322.625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(380.71875 0)"/>
+    </g>
+   </g>
+   <g id="patch_13">
+    <path d="M 161.85312 111.864 
+Q 168.64416 111.864 174.484871 111.864 
+" clip-path="url(#p014477253d)" style="fill: none; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 171.684871 110.464 
+L 174.484871 111.864 
+L 171.684871 113.264 
+z
+" clip-path="url(#p014477253d)" style="fill: #e26029; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <!-- Pipelines -->
+    <g style="fill: #1e293b" transform="translate(11.3184 165.62) scale(0.08 -0.08)">
+     <defs>
+      <path id="Jost-SemiBold-49" d="M 486 4480 
+L 486 0 
+L 1402 0 
+L 1402 4480 
+L 486 4480 
+z
+M 1043 3706 
+L 1933 3706 
+Q 2298 3706 2509 3542 
+Q 2720 3379 2720 3053 
+Q 2720 2733 2509 2566 
+Q 2298 2400 1933 2400 
+L 1043 2400 
+L 1043 1626 
+L 1933 1626 
+Q 2464 1626 2838 1798 
+Q 3213 1971 3411 2294 
+Q 3610 2618 3610 3053 
+Q 3610 3494 3411 3814 
+Q 3213 4134 2838 4307 
+Q 2464 4480 1933 4480 
+L 1043 4480 
+L 1043 3706 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Jost-SemiBold-49"/>
+     <use xlink:href="#Jost-SemiBold-d1" transform="translate(59.90625 0)"/>
+     <use xlink:href="#Jost-SemiBold-f1" transform="translate(87 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(147.203125 0)"/>
+     <use xlink:href="#Jost-SemiBold-de" transform="translate(202.703125 0)"/>
+     <use xlink:href="#Jost-SemiBold-d1" transform="translate(228.5 0)"/>
+     <use xlink:href="#Jost-SemiBold-e3" transform="translate(255.59375 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(311.5 0)"/>
+     <use xlink:href="#Jost-SemiBold-f8" transform="translate(367 0)"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <!-- Seen only through -->
+    <g style="fill: #1e293b" transform="translate(83.75616 159.637604) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-ad" d="M 3187 3866 
+Q 3021 4064 2758 4205 
+Q 2496 4346 2099 4346 
+Q 1619 4346 1344 4134 
+Q 1069 3923 1069 3546 
+Q 1069 3443 1117 3308 
+Q 1165 3174 1312 3046 
+Q 1459 2918 1754 2816 
+L 2682 2509 
+Q 3264 2317 3507 2000 
+Q 3750 1683 3750 1254 
+Q 3750 845 3545 547 
+Q 3341 250 2963 93 
+Q 2586 -64 2054 -64 
+Q 1670 -64 1344 29 
+Q 1018 122 765 298 
+Q 512 474 333 736 
+Q 301 781 310 816 
+Q 320 851 371 890 
+L 602 1050 
+Q 666 1088 701 1088 
+Q 736 1088 762 1050 
+Q 934 832 1100 688 
+Q 1267 544 1488 473 
+Q 1709 403 2029 403 
+Q 2534 403 2848 585 
+Q 3162 768 3162 1190 
+Q 3162 1350 3098 1481 
+Q 3034 1613 2880 1725 
+Q 2726 1837 2438 1946 
+L 1466 2278 
+Q 1114 2400 896 2592 
+Q 678 2784 579 3014 
+Q 480 3245 480 3488 
+Q 480 3891 685 4188 
+Q 890 4486 1251 4649 
+Q 1613 4813 2099 4813 
+Q 2426 4813 2698 4736 
+Q 2970 4659 3197 4518 
+Q 3424 4378 3597 4179 
+Q 3622 4154 3628 4122 
+Q 3635 4090 3597 4058 
+L 3302 3827 
+Q 3270 3808 3251 3817 
+Q 3232 3827 3187 3866 
+L 3187 3866 
+z
+" transform="scale(0.015625)"/>
+      <path id="LibreFranklin-Regular-1cb" d="M 678 -1056 
+Q 493 -1056 390 -1043 
+Q 288 -1030 288 -973 
+L 288 -723 
+Q 288 -678 323 -659 
+Q 358 -640 467 -640 
+L 870 -640 
+Q 1011 -640 1126 -547 
+Q 1242 -454 1318 -313 
+Q 1395 -173 1420 -29 
+Q 1446 115 1402 224 
+L 179 3283 
+Q 166 3328 182 3360 
+Q 198 3392 250 3392 
+L 646 3392 
+Q 685 3392 710 3376 
+Q 736 3360 749 3322 
+L 1702 838 
+Q 1728 781 1760 781 
+Q 1792 781 1818 858 
+L 2758 3322 
+Q 2778 3360 2797 3376 
+Q 2816 3392 2848 3392 
+L 3149 3392 
+Q 3194 3392 3213 3363 
+Q 3232 3334 3213 3296 
+L 1805 -301 
+Q 1715 -531 1606 -678 
+Q 1498 -826 1360 -906 
+Q 1222 -986 1056 -1021 
+Q 890 -1056 678 -1056 
+L 678 -1056 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-ad"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(64.09375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(122.1875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(180.28125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(238.6875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(260.09375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(320 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-155" transform="translate(378.40625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1cb" transform="translate(402.3125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(455.3125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(476.71875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(515.421875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-191" transform="translate(573.828125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(610.828125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1ad" transform="translate(670.734375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-131" transform="translate(728.640625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(788.84375 0)"/>
+    </g>
+    <!-- reports -->
+    <g style="fill: #1e293b" transform="translate(83.75616 170.13781) scale(0.073 -0.073)">
+     <use xlink:href="#LibreFranklin-Regular-191"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(37 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-18e" transform="translate(95.09375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(154.796875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-191" transform="translate(214.703125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(253 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(291.703125 0)"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- The raw pipelines -->
+    <g style="fill: #1e293b" transform="translate(185.62176 159.637604) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-b9" d="M 269 4678 
+Q 269 4710 285 4729 
+Q 301 4749 346 4749 
+L 3789 4749 
+Q 3827 4749 3846 4729 
+Q 3866 4710 3866 4678 
+L 3866 4346 
+Q 3866 4282 3789 4282 
+L 2490 4282 
+Q 2419 4282 2419 4218 
+L 2419 83 
+Q 2419 0 2342 0 
+L 1882 0 
+Q 1805 0 1805 83 
+L 1805 4211 
+Q 1805 4282 1741 4282 
+L 346 4282 
+Q 269 4282 269 4346 
+L 269 4678 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-b9"/>
+     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(64.5 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(122.90625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(181 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-191" transform="translate(202.40625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(240.109375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1c5" transform="translate(293.609375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(373.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-18e" transform="translate(394.609375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-13e" transform="translate(454.3125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-18e" transform="translate(478.21875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(537.921875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-155" transform="translate(596.015625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-13e" transform="translate(619.921875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(643.828125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(702.234375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(760.328125 0)"/>
+    </g>
+    <!-- that feed the model -->
+    <g style="fill: #1e293b" transform="translate(185.62176 170.820474) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-130" d="M 2208 3392 
+Q 2240 3392 2256 3373 
+Q 2272 3354 2272 3328 
+L 2272 3053 
+Q 2272 2989 2208 2989 
+L 1478 2989 
+Q 1427 2989 1427 2938 
+L 1427 90 
+Q 1427 0 1350 0 
+L 960 0 
+Q 890 0 890 83 
+L 890 2944 
+Q 890 2989 845 2989 
+L 218 2989 
+Q 154 2989 154 3053 
+L 154 3328 
+Q 154 3354 170 3373 
+Q 186 3392 224 3392 
+L 832 3392 
+Q 890 3392 890 3456 
+L 890 3923 
+Q 890 4326 1088 4537 
+Q 1286 4749 1690 4749 
+L 2221 4749 
+Q 2304 4749 2304 4672 
+L 2304 4422 
+Q 2304 4390 2288 4374 
+Q 2272 4358 2234 4358 
+L 1786 4358 
+Q 1587 4358 1500 4233 
+Q 1414 4109 1414 3898 
+L 1414 3450 
+Q 1414 3392 1472 3392 
+L 2208 3392 
+L 2208 3392 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-1a5"/>
+     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(38.703125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(97.109375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(150.609375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(189.3125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-130" transform="translate(210.71875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(246.625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(304.71875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(362.8125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(422.71875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(444.125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-139" transform="translate(482.828125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(541.234375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(599.328125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-15e" transform="translate(620.734375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(711.328125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(771.234375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(831.140625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-155" transform="translate(889.234375 0)"/>
+    </g>
+   </g>
+   <g id="patch_14">
+    <path d="M 161.85312 162.84 
+Q 168.64416 162.84 174.484871 162.84 
+" clip-path="url(#p014477253d)" style="fill: none; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 171.684871 161.44 
+L 174.484871 162.84 
+L 171.684871 164.24 
+z
+" clip-path="url(#p014477253d)" style="fill: #e26029; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <!-- Integration -->
+    <g style="fill: #1e293b" transform="translate(11.3184 216.596) scale(0.08 -0.08)">
+     <defs>
+      <path id="Jost-SemiBold-ca" d="M 269 -205 
+Q 294 -589 476 -886 
+Q 659 -1184 1004 -1347 
+Q 1350 -1510 1862 -1510 
+Q 2285 -1510 2643 -1347 
+Q 3002 -1184 3216 -832 
+Q 3430 -480 3430 64 
+L 3430 2944 
+L 2630 2944 
+L 2630 64 
+Q 2630 -237 2518 -435 
+Q 2406 -634 2224 -730 
+Q 2042 -826 1837 -826 
+Q 1613 -826 1446 -749 
+Q 1280 -672 1184 -534 
+Q 1088 -397 1082 -205 
+L 269 -205 
+z
+M 211 1498 
+Q 211 1011 409 675 
+Q 608 339 934 166 
+Q 1261 -6 1626 -6 
+Q 1997 -6 2281 170 
+Q 2566 346 2729 685 
+Q 2893 1024 2893 1498 
+Q 2893 1978 2729 2314 
+Q 2566 2650 2281 2829 
+Q 1997 3008 1626 3008 
+Q 1261 3008 934 2835 
+Q 608 2662 409 2326 
+Q 211 1990 211 1498 
+z
+M 1069 1498 
+Q 1069 1766 1177 1948 
+Q 1286 2131 1472 2227 
+Q 1658 2323 1869 2323 
+Q 2010 2323 2144 2268 
+Q 2278 2214 2390 2112 
+Q 2502 2010 2566 1856 
+Q 2630 1702 2630 1498 
+Q 2630 1229 2518 1046 
+Q 2406 864 2230 771 
+Q 2054 678 1869 678 
+Q 1658 678 1472 774 
+Q 1286 870 1177 1052 
+Q 1069 1235 1069 1498 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Jost-SemiBold-28"/>
+     <use xlink:href="#Jost-SemiBold-e3" transform="translate(29.59375 0)"/>
+     <use xlink:href="#Jost-SemiBold-fe" transform="translate(85.5 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(114.90625 0)"/>
+     <use xlink:href="#Jost-SemiBold-ca" transform="translate(170.40625 0)"/>
+     <use xlink:href="#Jost-SemiBold-f3" transform="translate(230.203125 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(269.203125 0)"/>
+     <use xlink:href="#Jost-SemiBold-fe" transform="translate(321.296875 0)"/>
+     <use xlink:href="#Jost-SemiBold-d1" transform="translate(350.703125 0)"/>
+     <use xlink:href="#Jost-SemiBold-e8" transform="translate(377.796875 0)"/>
+     <use xlink:href="#Jost-SemiBold-e3" transform="translate(435.390625 0)"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- Assumed to be joined -->
+    <g style="fill: #1e293b" transform="translate(83.75616 210.595354) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-14f" d="M 1037 -186 
+Q 1037 -640 841 -864 
+Q 646 -1088 141 -1088 
+Q -141 -1088 -211 -1072 
+Q -282 -1056 -282 -1005 
+L -282 -723 
+Q -282 -698 -266 -675 
+Q -250 -653 -218 -653 
+L 109 -634 
+Q 314 -627 406 -521 
+Q 499 -416 499 -147 
+L 499 3302 
+Q 499 3392 576 3392 
+L 966 3392 
+Q 1037 3392 1037 3309 
+L 1037 -186 
+L 1037 -186 
+z
+M 1056 4122 
+Q 1056 4000 947 4000 
+L 570 4000 
+Q 474 4000 474 4109 
+L 474 4646 
+Q 474 4749 563 4749 
+L 973 4749 
+Q 1056 4749 1056 4653 
+L 1056 4122 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-1"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(69.296875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(120.5 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1ad" transform="translate(171.703125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-15e" transform="translate(229.609375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(320.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(378.296875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(438.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(459.609375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(497.015625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(556.921875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-108" transform="translate(578.328125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(638.234375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(696.328125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-14f" transform="translate(717.734375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(741.640625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-13e" transform="translate(801.546875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(825.453125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(883.859375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(941.953125 0)"/>
+    </g>
+    <!-- up -->
+    <g style="fill: #1e293b" transform="translate(83.75616 220.49331) scale(0.073 -0.073)">
+     <use xlink:href="#LibreFranklin-Regular-1ad"/>
+     <use xlink:href="#LibreFranklin-Regular-18e" transform="translate(57.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- Fragmented systems -->
+    <g style="fill: #1e293b" transform="translate(185.62176 210.577104) scale(0.073 -0.073)">
+     <defs>
+      <path id="LibreFranklin-Regular-46" d="M 621 4659 
+Q 621 4749 698 4749 
+L 3514 4749 
+Q 3578 4749 3578 4678 
+L 3578 4352 
+Q 3578 4275 3494 4275 
+L 1318 4275 
+Q 1235 4275 1235 4198 
+L 1235 2624 
+Q 1235 2554 1306 2554 
+L 3014 2554 
+Q 3085 2554 3085 2490 
+L 3085 2150 
+Q 3085 2093 3014 2093 
+L 1306 2093 
+Q 1235 2093 1235 2022 
+L 1235 83 
+Q 1235 0 1146 0 
+L 710 0 
+Q 659 0 640 19 
+Q 621 38 621 90 
+L 621 4659 
+L 621 4659 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LibreFranklin-Regular-46"/>
+     <use xlink:href="#LibreFranklin-Regular-191" transform="translate(54.5 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(92.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-131" transform="translate(147 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-15e" transform="translate(207.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(297.796875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(355.890625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(413 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(450.40625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(508.5 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(568.40625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(589.8125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1cb" transform="translate(639.71875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(691.125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(741.03125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(778.4375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-15e" transform="translate(836.53125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(927.125 0)"/>
+    </g>
+    <!-- and siloed platforms -->
+    <g style="fill: #1e293b" transform="translate(185.62176 221.230724) scale(0.073 -0.073)">
+     <use xlink:href="#LibreFranklin-Regular-ed"/>
+     <use xlink:href="#LibreFranklin-Regular-160" transform="translate(54.796875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(113.203125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(173.109375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(194.515625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-13e" transform="translate(245.71875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-155" transform="translate(269.625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(293.53125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-118" transform="translate(353.4375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-110" transform="translate(411.53125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-30d" transform="translate(471.4375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-18e" transform="translate(492.84375 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-155" transform="translate(552.546875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-ed" transform="translate(576.453125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-1a5" transform="translate(629.953125 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-130" transform="translate(668.65625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-16b" transform="translate(704.5625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-191" transform="translate(764.46875 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-15e" transform="translate(802.765625 0)"/>
+     <use xlink:href="#LibreFranklin-Regular-199" transform="translate(893.359375 0)"/>
+    </g>
+   </g>
+   <g id="patch_15">
+    <path d="M 161.85312 213.816 
+Q 168.64416 213.816 174.484871 213.816 
+" clip-path="url(#p014477253d)" style="fill: none; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 171.684871 212.416 
+L 174.484871 213.816 
+L 171.684871 215.216 
+z
+" clip-path="url(#p014477253d)" style="fill: #e26029; stroke: #e26029; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <!-- The maturity gap: the distance between the dashboard and -->
+    <g style="fill: #bf5123" transform="translate(45.2736 264.518237) scale(0.076 -0.076)">
+     <defs>
+      <path id="Jost-SemiBold-56" d="M 38 3654 
+L 1242 3654 
+L 1242 0 
+L 2157 0 
+L 2157 3654 
+L 3366 3654 
+L 3366 4480 
+L 38 4480 
+L 38 3654 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-e2" d="M 4762 1882 
+Q 4762 2240 4662 2493 
+Q 4563 2746 4358 2877 
+Q 4154 3008 3827 3008 
+Q 3526 3008 3292 2880 
+Q 3059 2752 2899 2502 
+Q 2803 2752 2592 2880 
+Q 2381 3008 2054 3008 
+Q 1760 3008 1549 2880 
+Q 1338 2752 1210 2509 
+L 1210 2944 
+L 410 2944 
+L 410 0 
+L 1210 0 
+L 1210 1792 
+Q 1210 1984 1274 2121 
+Q 1338 2259 1453 2326 
+Q 1568 2394 1722 2394 
+Q 1952 2394 2054 2243 
+Q 2157 2093 2157 1792 
+L 2157 0 
+L 2982 0 
+L 2982 1792 
+Q 2982 1984 3046 2121 
+Q 3110 2259 3225 2326 
+Q 3341 2394 3494 2394 
+Q 3725 2394 3827 2243 
+Q 3930 2093 3930 1792 
+L 3930 0 
+L 4762 0 
+L 4762 1882 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-1c4" d="M 486 378 
+Q 486 173 636 19 
+Q 787 -134 1011 -134 
+Q 1242 -134 1389 19 
+Q 1536 173 1536 378 
+Q 1536 595 1389 745 
+Q 1242 896 1011 896 
+Q 787 896 636 745 
+Q 486 595 486 378 
+z
+M 486 2784 
+Q 486 2573 636 2419 
+Q 787 2266 1011 2266 
+Q 1242 2266 1389 2419 
+Q 1536 2573 1536 2784 
+Q 1536 2995 1389 3148 
+Q 1242 3302 1011 3302 
+Q 787 3302 636 3148 
+Q 486 2995 486 2784 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-b6" d="M 1222 4992 
+L 390 4992 
+L 390 0 
+L 1222 0 
+L 1222 4992 
+z
+M 3642 1472 
+Q 3642 1965 3443 2307 
+Q 3245 2650 2921 2829 
+Q 2598 3008 2227 3008 
+Q 1862 3008 1577 2822 
+Q 1293 2637 1126 2294 
+Q 960 1952 960 1472 
+Q 960 998 1126 652 
+Q 1293 307 1577 121 
+Q 1862 -64 2227 -64 
+Q 2598 -64 2921 115 
+Q 3245 294 3443 640 
+Q 3642 986 3642 1472 
+z
+M 2784 1472 
+Q 2784 1210 2675 1018 
+Q 2566 826 2384 723 
+Q 2202 621 1984 621 
+Q 1798 621 1622 720 
+Q 1446 819 1334 1011 
+Q 1222 1203 1222 1472 
+Q 1222 1741 1334 1933 
+Q 1446 2125 1622 2224 
+Q 1798 2323 1984 2323 
+Q 2202 2323 2384 2220 
+Q 2566 2118 2675 1926 
+Q 2784 1734 2784 1472 
+z
+" transform="scale(0.015625)"/>
+      <path id="Jost-SemiBold-10e" d="M -26 2944 
+L 1421 -198 
+L 2342 1677 
+L 3290 -198 
+L 4730 2944 
+L 3853 2944 
+L 3200 1306 
+L 2336 3168 
+L 1504 1312 
+L 858 2944 
+L -26 2944 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Jost-SemiBold-56"/>
+     <use xlink:href="#Jost-SemiBold-cf" transform="translate(53.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(108.59375 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(164.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-e2" transform="translate(194.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(274.890625 0)"/>
+     <use xlink:href="#Jost-SemiBold-fe" transform="translate(326.984375 0)"/>
+     <use xlink:href="#Jost-SemiBold-102" transform="translate(356.390625 0)"/>
+     <use xlink:href="#Jost-SemiBold-f3" transform="translate(412.296875 0)"/>
+     <use xlink:href="#Jost-SemiBold-d1" transform="translate(451.296875 0)"/>
+     <use xlink:href="#Jost-SemiBold-fe" transform="translate(478.390625 0)"/>
+     <use xlink:href="#Jost-SemiBold-116" transform="translate(507.796875 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(557.390625 0)"/>
+     <use xlink:href="#Jost-SemiBold-ca" transform="translate(587.390625 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(647.1875 0)"/>
+     <use xlink:href="#Jost-SemiBold-f1" transform="translate(699.28125 0)"/>
+     <use xlink:href="#Jost-SemiBold-1c4" transform="translate(759.484375 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(790.984375 0)"/>
+     <use xlink:href="#Jost-SemiBold-fe" transform="translate(820.984375 0)"/>
+     <use xlink:href="#Jost-SemiBold-cf" transform="translate(850.390625 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(905.890625 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(961.390625 0)"/>
+     <use xlink:href="#Jost-SemiBold-bd" transform="translate(991.390625 0)"/>
+     <use xlink:href="#Jost-SemiBold-d1" transform="translate(1051.59375 0)"/>
+     <use xlink:href="#Jost-SemiBold-f8" transform="translate(1078.6875 0)"/>
+     <use xlink:href="#Jost-SemiBold-fe" transform="translate(1122.59375 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(1152 0)"/>
+     <use xlink:href="#Jost-SemiBold-e3" transform="translate(1204.09375 0)"/>
+     <use xlink:href="#Jost-SemiBold-b7" transform="translate(1260 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(1308.90625 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(1364.40625 0)"/>
+     <use xlink:href="#Jost-SemiBold-b6" transform="translate(1394.40625 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(1454.609375 0)"/>
+     <use xlink:href="#Jost-SemiBold-fe" transform="translate(1510.109375 0)"/>
+     <use xlink:href="#Jost-SemiBold-10e" transform="translate(1539.515625 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(1611.609375 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(1667.109375 0)"/>
+     <use xlink:href="#Jost-SemiBold-e3" transform="translate(1722.609375 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(1778.515625 0)"/>
+     <use xlink:href="#Jost-SemiBold-fe" transform="translate(1808.515625 0)"/>
+     <use xlink:href="#Jost-SemiBold-cf" transform="translate(1837.921875 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(1893.421875 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(1948.921875 0)"/>
+     <use xlink:href="#Jost-SemiBold-bd" transform="translate(1978.921875 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(2039.125 0)"/>
+     <use xlink:href="#Jost-SemiBold-f8" transform="translate(2091.21875 0)"/>
+     <use xlink:href="#Jost-SemiBold-cf" transform="translate(2135.125 0)"/>
+     <use xlink:href="#Jost-SemiBold-b6" transform="translate(2190.625 0)"/>
+     <use xlink:href="#Jost-SemiBold-e8" transform="translate(2250.828125 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(2308.421875 0)"/>
+     <use xlink:href="#Jost-SemiBold-f3" transform="translate(2360.515625 0)"/>
+     <use xlink:href="#Jost-SemiBold-bd" transform="translate(2399.515625 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(2459.71875 0)"/>
+     <use xlink:href="#Jost-SemiBold-ac" transform="translate(2489.71875 0)"/>
+     <use xlink:href="#Jost-SemiBold-e3" transform="translate(2541.8125 0)"/>
+     <use xlink:href="#Jost-SemiBold-bd" transform="translate(2597.71875 0)"/>
+    </g>
+    <!-- the pipelines -->
+    <g style="fill: #bf5123" transform="translate(45.2736 277.7572) scale(0.076 -0.076)">
+     <use xlink:href="#Jost-SemiBold-fe"/>
+     <use xlink:href="#Jost-SemiBold-cf" transform="translate(29.40625 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(84.90625 0)"/>
+     <use xlink:href="#Jost-SemiBold-1" transform="translate(140.40625 0)"/>
+     <use xlink:href="#Jost-SemiBold-f1" transform="translate(170.40625 0)"/>
+     <use xlink:href="#Jost-SemiBold-d1" transform="translate(230.609375 0)"/>
+     <use xlink:href="#Jost-SemiBold-f1" transform="translate(257.703125 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(317.90625 0)"/>
+     <use xlink:href="#Jost-SemiBold-de" transform="translate(373.40625 0)"/>
+     <use xlink:href="#Jost-SemiBold-d1" transform="translate(399.203125 0)"/>
+     <use xlink:href="#Jost-SemiBold-e3" transform="translate(426.296875 0)"/>
+     <use xlink:href="#Jost-SemiBold-bf" transform="translate(482.203125 0)"/>
+     <use xlink:href="#Jost-SemiBold-f8" transform="translate(537.703125 0)"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!--  -->
+    <g style="fill: #e26029" transform="translate(21.796 275.54) scale(0.13 -0.13)">
+     <defs>
+      <path id="bootstrap-icons-361" d="M 3179 5589 
+Q 3179 5611 3200 5589 
+L 3221 5589 
+L 3243 5568 
+L 5995 896 
+Q 6016 875 5995 832 
+L 5973 811 
+L 5952 811 
+L 448 811 
+L 427 811 
+L 405 832 
+Q 384 875 405 896 
+L 3157 5568 
+L 3179 5589 
+z
+M 3584 5781 
+Q 3541 5888 3434 5941 
+Q 3328 5995 3200 5995 
+Q 3072 5995 2965 5941 
+Q 2859 5888 2816 5781 
+L 64 1109 
+Q -21 960 11 789 
+Q 43 619 160 512 
+Q 277 405 448 405 
+L 5952 405 
+Q 6123 405 6240 512 
+Q 6357 619 6389 789 
+Q 6421 960 6336 1109 
+L 3584 5781 
+z
+M 2795 1600 
+Q 2795 1771 2912 1888 
+Q 3029 2005 3200 2005 
+Q 3371 2005 3488 1888 
+Q 3605 1771 3605 1600 
+Q 3605 1429 3488 1312 
+Q 3371 1195 3200 1195 
+Q 3029 1195 2912 1312 
+Q 2795 1429 2795 1600 
+z
+M 2837 4011 
+Q 2837 4096 2880 4192 
+Q 2923 4288 3008 4341 
+Q 3093 4395 3200 4395 
+Q 3307 4395 3392 4341 
+Q 3477 4288 3520 4192 
+Q 3563 4096 3563 4011 
+L 3413 2603 
+Q 3413 2517 3349 2453 
+Q 3285 2389 3200 2389 
+Q 3115 2389 3051 2453 
+Q 2987 2517 2987 2603 
+L 2837 4011 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#bootstrap-icons-361"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p014477253d">
+   <rect x="0" y="0" width="282.96" height="297.36"/>
+  </clipPath>
+ </defs>
+</svg>

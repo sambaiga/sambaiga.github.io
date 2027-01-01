@@ -21,7 +21,7 @@ execute:
   echo: false
 ---
 
-In Parts 1 and 2, we saw that while 80% of organisations run AI pilots, only 5% actually get measurable value. Those posts argued that this gap is mostly about strategy; many AI projects fail because they lack a clear focus, a guiding policy, or targeted actions. That explanation is still true, but it is not the full picture.
+Parts 1 and 2 started from a gap reported by the MIT NANDA study of 2025: most organisations had explored or piloted general-purpose AI tools, yet 95% saw no measurable return [@MLQ2025]. Those posts argued that this gap is mostly about strategy; many AI projects fail because they lack a clear focus, a guiding policy, or targeted actions. That explanation is still true, but it is not the full picture.
 
 Some organisations have followed the advice from Parts 1 and 2. They have a clear focus, a solid strategy, and well-planned pilots. Yet, they still struggle to turn these efforts into real business value. Having a strategy and roadmap is important, but it is not enough. What is missing is a strong business model.
 
@@ -35,7 +35,7 @@ Before we look at the framework, let’s clarify what makes AI disruptive to bus
 
 The three main AI features from Part 1 are clearly evident in business models. First, organisations often find out what AI can do before they know which customer problem it solves. This leads to products that talk about themselves instead of solving real problems. Second, revenue models based on today’s AI capabilities can quickly become outdated before the product can grow. Third, AI often creates value in ways that do not match up with when revenue is earned. Traditional business models, which link product delivery directly to payment, do not fit well with these AI realities.
 
-Amazon Alexa is a good example of this problem. Technically, Alexa was impressive: top-notch voice recognition, strong platform integration, and devices in millions of homes. The AI strategy made sense, and the platform worked well. But the business model did not succeed. Most users only used Alexa for free features like timers, weather, and music. The revenue Amazon hoped for from shopping, subscriptions, and paid services never reached the needed scale. By 2022, the division was losing about ten billion dollars a year [@AmazonAlexa2022]. In 2023, Amazon restructured the team, cutting hundreds of jobs and quietly admitting the business model was not working.
+Amazon Alexa is a good example of this problem. Technically, Alexa was impressive: top-notch voice recognition, strong platform integration, and devices in millions of homes. The AI strategy made sense, and the platform worked well. But the business model did not succeed. Most users, according to the same report, asked for free features like timers, weather, and music. The revenue Amazon hoped for from shopping, subscriptions, and paid services did not reach the needed scale. Business Insider reported in 2022 that Alexa and other devices were on pace to lose about $10 billion that year, because most of the usage was not monetisable [@AmazonAlexa2022]. In November 2023, Amazon cut several hundred jobs in the Alexa division and said it was shifting effort towards generative AI [@Alexa2023].
 
 The key question was never really answered before Alexa launched: what real problem would voice AI solve for a customer who would pay for it? This is not just a strategy issue; it is a business model issue. Organisations that mix up the two often end up with results like Alexa.
 
@@ -43,253 +43,9 @@ The key question was never really answered before Alexa launched: what real prob
 
 The AI Business Model Innovation Framework has four parts: Data Foundation Establishment, Value-Centric Data Exploitation, Strategic AI Co-Innovation, and AI Value Realisation. The first three occur in order, while the fourth, AI Value Realisation, should be present throughout the process, not just at the end. This matters because many organisations treat value realisation as something to add after launch, but with AI, that approach fails. Value realisation needs to be built in from the beginning, right alongside the data foundation.
 
-::: {#fig-bmi-framework}
+![The AI Business Model Innovation Framework. Three stages run in order and the results of an offering feed back to the data. Value realisation, with three components, applies in every stage.](bmi-framework.svg){fig-alt="Three stage cards in order: 1 Data foundation, 2 Value-centric data exploitation, 3 Strategic AI co-innovation. A dashed arrow returns from stage 3 to stage 1, labelled results feed back to the data. Below, an orange panel, Value realisation in every stage, lists value architecture, monetisation and valuation with the question each asks." #fig-bmi-framework fig-align="center" width="90%"}
 
-```{=html}
-<style>
-.dg-bmi {
-  font-family: 'Jost', system-ui, sans-serif;
-  background: #F8F9FA;
-  border-radius: 10px;
-  padding: 20px 16px 16px;
-  overflow-x: auto;
-}
-.dg-bmi-inner {
-  min-width: 560px;
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-}
-.dg-bmi-seq {
-  display: flex;
-  align-items: stretch;
-  gap: 0;
-}
-.dg-bmi-el {
-  flex: 1;
-  background: #fff;
-  border: 1px solid #E9ECEF;
-  border-radius: 8px 8px 0 0;
-  border-bottom: none;
-  padding: 14px 12px 16px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
-  position: relative;
-}
-.dg-bmi-el::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0;
-  width: 100%; height: 4px;
-  border-radius: 8px 8px 0 0;
-}
-.dg-bmi-el.el1::before { background: #1E293B; }
-.dg-bmi-el.el2::before { background: #8B5CF6; }
-.dg-bmi-el.el3::before { background: #7C3AED; }
-.dg-bmi-el-num {
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #ADB5BD;
-}
-.dg-bmi-el-icon {
-  width: 48px; height: 48px;
-  border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 22px;
-  flex-shrink: 0;
-}
-.dg-bmi-el.el1 .dg-bmi-el-icon { background: rgba(30,41,59,0.08); color: #1E293B; }
-.dg-bmi-el.el2 .dg-bmi-el-icon { background: rgba(139,92,246,0.1); color: #8B5CF6; }
-.dg-bmi-el.el3 .dg-bmi-el-icon { background: rgba(124,58,237,0.1); color: #7C3AED; }
-.dg-bmi-el-title {
-  font-size: 12px;
-  font-weight: 700;
-  text-align: center;
-  color: #1E293B;
-  line-height: 1.3;
-}
-.dg-bmi-el-sub {
-  font-size: 10px;
-  color: #6B7280;
-  text-align: center;
-  line-height: 1.35;
-}
-.dg-bmi-seq-arrow {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 28px;
-  flex-shrink: 0;
-  color: #CED4DA;
-  font-size: 15px;
-  padding-top: 4px;
-}
-.dg-bmi-connectors {
-  display: flex;
-  gap: 0;
-}
-.dg-bmi-connector-col {
-  flex: 1;
-  display: flex;
-  justify-content: center;
-}
-.dg-bmi-connector-col .dg-connector-line {
-  width: 2px;
-  height: 16px;
-  background: #DEE2E6;
-}
-.dg-bmi-connector-gap {
-  width: 28px;
-  flex-shrink: 0;
-}
-.dg-bmi-transversal {
-  background: #fff;
-  border: 1.5px solid #10B981;
-  border-radius: 0 0 8px 8px;
-  overflow: hidden;
-  box-shadow: 0 2px 6px rgba(16,185,129,0.12);
-}
-.dg-bmi-tv-header {
-  background: #10B981;
-  padding: 8px 14px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.dg-bmi-tv-header i { font-size: 16px; color: #fff; }
-.dg-bmi-tv-title {
-  font-size: 11px;
-  font-weight: 700;
-  color: #fff;
-  letter-spacing: 0.04em;
-}
-.dg-bmi-tv-badge {
-  margin-left: auto;
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  background: rgba(255,255,255,0.2);
-  color: #fff;
-  padding: 2px 8px;
-  border-radius: 99px;
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-.dg-bmi-tv-components {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0;
-  padding: 0;
-}
-.dg-bmi-tv-comp {
-  padding: 12px 12px 13px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 4px;
-}
-.dg-bmi-tv-comp + .dg-bmi-tv-comp {
-  border-left: 1px solid #E9ECEF;
-}
-.dg-bmi-tv-comp i {
-  font-size: 16px;
-  color: #10B981;
-}
-.dg-bmi-tv-comp-title {
-  font-size: 11px;
-  font-weight: 700;
-  color: #1E293B;
-}
-.dg-bmi-tv-comp-q {
-  font-size: 9.5px;
-  color: #6B7280;
-  line-height: 1.3;
-  font-style: italic;
-}
-</style>
-<div class="dg-bmi" role="img" aria-label="AI Business Model Innovation Framework. Three sequential elements: Element 1, Data Foundation — proprietary data as a cornered resource. Element 2, Value-Centric Data Exploitation — insights anchored to business goals. Element 3, Strategic AI Co-Innovation — redesigning the business model. Below all three, running transversally, is AI Value Realisation with three components: Value Architecture (who is this for and what does it solve), Monetisation (how is value captured), and Valuation (are we tracking outcomes or activity).">
-  <div class="dg-bmi-inner">
-    <div class="dg-bmi-seq">
-      <div class="dg-bmi-el el1">
-        <span class="dg-bmi-el-num">Element 01</span>
-        <div class="dg-bmi-el-icon" aria-hidden="true">
-          <i class="bi bi-database"></i>
-        </div>
-        <div class="dg-bmi-el-title">Data Foundation</div>
-        <div class="dg-bmi-el-sub">Proprietary data as a cornered resource</div>
-      </div>
-      <div class="dg-bmi-seq-arrow" aria-hidden="true">
-        <i class="bi bi-arrow-right"></i>
-      </div>
-      <div class="dg-bmi-el el2">
-        <span class="dg-bmi-el-num">Element 02</span>
-        <div class="dg-bmi-el-icon" aria-hidden="true">
-          <i class="bi bi-graph-up-arrow"></i>
-        </div>
-        <div class="dg-bmi-el-title">Value-Centric Data Exploitation</div>
-        <div class="dg-bmi-el-sub">Insights anchored to business goals</div>
-      </div>
-      <div class="dg-bmi-seq-arrow" aria-hidden="true">
-        <i class="bi bi-arrow-right"></i>
-      </div>
-      <div class="dg-bmi-el el3">
-        <span class="dg-bmi-el-num">Element 03</span>
-        <div class="dg-bmi-el-icon" aria-hidden="true">
-          <i class="bi bi-people"></i>
-        </div>
-        <div class="dg-bmi-el-title">Strategic AI Co-Innovation</div>
-        <div class="dg-bmi-el-sub">Redesigning the business model</div>
-      </div>
-    </div>
-    <div class="dg-bmi-connectors" aria-hidden="true">
-      <div class="dg-bmi-connector-col"><div class="dg-connector-line"></div></div>
-      <div class="dg-bmi-connector-gap"></div>
-      <div class="dg-bmi-connector-col"><div class="dg-connector-line"></div></div>
-      <div class="dg-bmi-connector-gap"></div>
-      <div class="dg-bmi-connector-col"><div class="dg-connector-line"></div></div>
-    </div>
-    <div class="dg-bmi-transversal">
-      <div class="dg-bmi-tv-header">
-        <i class="bi bi-cash-coin" aria-hidden="true"></i>
-        <span class="dg-bmi-tv-title">AI Value Realisation — Element 04</span>
-        <span class="dg-bmi-tv-badge">
-          <i class="bi bi-arrows-expand" aria-hidden="true"></i> Transversal
-        </span>
-      </div>
-      <div class="dg-bmi-tv-components">
-        <div class="dg-bmi-tv-comp">
-          <i class="bi bi-diagram-3" aria-hidden="true"></i>
-          <div class="dg-bmi-tv-comp-title">Value Architecture</div>
-          <div class="dg-bmi-tv-comp-q">Who is this for, and what specifically does it solve?</div>
-        </div>
-        <div class="dg-bmi-tv-comp">
-          <i class="bi bi-cash-coin" aria-hidden="true"></i>
-          <div class="dg-bmi-tv-comp-title">Monetisation</div>
-          <div class="dg-bmi-tv-comp-q">How does the organisation capture value, and when is that decided?</div>
-        </div>
-        <div class="dg-bmi-tv-comp">
-          <i class="bi bi-bar-chart-line" aria-hidden="true"></i>
-          <div class="dg-bmi-tv-comp-title">Valuation</div>
-          <div class="dg-bmi-tv-comp-q">Are we tracking outcomes or counting activity?</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-```
-
-The AI Business Model Innovation Framework: three sequential elements flow from data foundation through to co-innovation, while AI Value Realisation runs transversally — present at every stage, not just at the end.
-
-:::
-
-@fig-bmi-framework shows how the four elements connect. The rest of this section explains each one in detail.
+@fig-bmi-framework shows how the four elements connect. The three stages run in order, but the results of an offering feed back to the data foundation, so in practice they form a cycle. The rest of this section explains each element in detail.
 
 ### Element 1: Data Foundation Establishment
 
@@ -297,7 +53,7 @@ The data foundation is the starting point for everything else. In terms of plann
 
 From a business model perspective, the data foundation is more than just a technical need. In Helmer’s [@Helmer2016] framework, proprietary data is a Cornered Resource, something competitors cannot easily get. This is the stage when that resource is created or lost. If organisations treat data as something to fix later, they not only build up technical debt—they also lose a long-term advantage. Managing data well, connecting it across systems, and aligning it with business goals does more than prepare for AI. It creates a position that is hard for others to copy.
 
-At this stage, the main tasks are updating data strategy and governance, finding the right data sources, building data pipelines, and running regular quality checks. @Deloitte2025 points out that overestimating data maturity is the top reason AI pilots fail. Many organisations think their data is better than it is, and only realise the problem after spending money and setting deadlines. Being honest here prevents that. Investing in the data foundation is not just a cost; it is the key asset for the whole framework.
+At this stage, the main tasks are updating data strategy and governance, finding the right data sources, building data pipelines, and running regular quality checks. @Deloitte2025 reports that many organisations overestimate their data maturity and invest in AI applications before closing core data or infrastructure gaps, which delays results. They think their data is better than it is, and only realise the problem after spending money and setting deadlines. Being honest here prevents that. Investing in the data foundation is not just a cost; it is the key asset for the whole framework.
 
 ### Element 2: Value-Centric Data Exploitation
 
@@ -307,7 +63,7 @@ Once the data foundation is in place, the next step is to derive useful insights
 
 The main activities here align with the guiding policy in Part 2. At this stage, developing or updating your AI strategy means ensuring your analysis aligns with the main challenge identified earlier. Improving AI governance, transforming data, extracting knowledge, and testing new ideas all help turn strategy into a business model.
 
-::: {.callout-note appearance=“simple”}
+::: {.callout-note appearance="simple"}
 For example, a logistics company facing unpredictable last-mile deliveries does not analyse all its data. Instead, it focuses on route, weather, and demand data to support dynamic scheduling. Every insight is checked by asking: does this help solve the main problem? This focus is what makes value-centric exploitation different from just exploring data with a budget.
 :::
 
@@ -319,82 +75,9 @@ The third element is where insights turn into products and the business model ge
 
 It is important to understand the difference between the two ways of using AI. Task augmentation means using AI to improve current processes, such as speeding up paperwork or improving forecasts. Autonomous systems use AI to create brand new products or services. Both are valid, but each leads to very different business models, revenue streams, costs, and competition.
 
-Klarna’s AI assistant [@Klarna2024] shows this difference well. Instead of just speeding up its customer service team, Klarna replaced about 700 agents with an AI system that handled two-thirds of all chats in its first month. This was not just improving a task—it was a whole new way of working, with a new cost structure and a new way to capture value. The business model changed, and this shift came from co-innovating with partners and the AI itself, not just following a roadmap.
+Klarna’s AI assistant [@Klarna2024] shows this difference well. Instead of just speeding up its customer service team, Klarna reported that its AI assistant handled two-thirds of all customer service chats in its first month, work the company equated to 700 full-time agents [@Klarna2024]. That is more than improving a task. It points to a different way of working, with a different cost structure, although Klarna's announcement does not describe its business model.
 
-::: {#fig-aug-vs-autonomous}
-
-```{=html}
-<style>
-.dg-aug { font-family:'Jost',system-ui,sans-serif; background:#F8F9FA; border-radius:10px; padding:20px 16px; overflow-x:auto; }
-.dg-aug-grid { display:grid; grid-template-columns:1fr 36px 1fr; align-items:start; gap:0; min-width:500px; }
-.dg-aug-card { background:#fff; border:1px solid #E9ECEF; border-radius:8px; overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,.06); }
-.dg-aug-card-hd { padding:10px 12px 9px; display:flex; align-items:center; gap:7px; }
-.dg-aug-card-hd i { font-size:15px; color:#fff; }
-.dg-aug-card-hd-text { font-size:11px; font-weight:700; color:#fff; }
-.dg-aug-card.augment .dg-aug-card-hd { background:#1E293B; }
-.dg-aug-card.autonomous .dg-aug-card-hd { background:#8B5CF6; }
-.dg-aug-card-body { padding:12px 12px 14px; display:flex; flex-direction:column; gap:8px; }
-.dg-aug-item { display:flex; gap:7px; align-items:flex-start; }
-.dg-aug-item i { font-size:13px; margin-top:1px; flex-shrink:0; }
-.dg-aug-card.augment .dg-aug-item i { color:#1E293B; }
-.dg-aug-card.autonomous .dg-aug-item i { color:#8B5CF6; }
-.dg-aug-item-text { font-size:10px; color:#374151; line-height:1.4; }
-.dg-aug-item-label { font-size:9.5px; font-weight:700; color:#1E293B; display:block; margin-bottom:1px; }
-.dg-aug-example { margin-top:6px; padding-top:8px; border-top:1px solid #F3F4F6; font-size:9px; color:#6B7280; font-style:italic; line-height:1.4; }
-.dg-aug-vs { display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:700; color:#ADB5BD; padding-top:48px; }
-</style>
-<div class="dg-aug" role="img" aria-label="Two AI deployment modes compared. Task augmentation: layers AI onto existing processes, keeps the same business model and cost structure, produces efficiency gains that are easily replicated. Example: AI drafting contracts faster, better forecasts. Autonomous systems: replaces entire processes with AI-native operations, restructures costs, creates new revenue models and structural competitive advantage. Example: Klarna replaced 700 agents with an AI system handling two-thirds of all chats.">
-  <div class="dg-aug-grid">
-    <div class="dg-aug-card augment">
-      <div class="dg-aug-card-hd">
-        <i class="bi bi-layers" aria-hidden="true"></i>
-        <span class="dg-aug-card-hd-text">Task Augmentation</span>
-      </div>
-      <div class="dg-aug-card-body">
-        <div class="dg-aug-item">
-          <i class="bi bi-arrow-up-circle" aria-hidden="true"></i>
-          <div class="dg-aug-item-text"><span class="dg-aug-item-label">What changes</span>Speed and accuracy of existing tasks</div>
-        </div>
-        <div class="dg-aug-item">
-          <i class="bi bi-currency-dollar" aria-hidden="true"></i>
-          <div class="dg-aug-item-text"><span class="dg-aug-item-label">Business model</span>Same structure, incremental cost reduction</div>
-        </div>
-        <div class="dg-aug-item">
-          <i class="bi bi-shield" aria-hidden="true"></i>
-          <div class="dg-aug-item-text"><span class="dg-aug-item-label">Competitive position</span>Efficiency gains, easily replicated by rivals</div>
-        </div>
-        <div class="dg-aug-example">e.g. AI drafts contracts faster · demand forecasts improve accuracy</div>
-      </div>
-    </div>
-    <div class="dg-aug-vs" aria-hidden="true">VS</div>
-    <div class="dg-aug-card autonomous">
-      <div class="dg-aug-card-hd">
-        <i class="bi bi-cpu" aria-hidden="true"></i>
-        <span class="dg-aug-card-hd-text">Autonomous Systems</span>
-      </div>
-      <div class="dg-aug-card-body">
-        <div class="dg-aug-item">
-          <i class="bi bi-arrow-repeat" aria-hidden="true"></i>
-          <div class="dg-aug-item-text"><span class="dg-aug-item-label">What changes</span>Entire process replaced by AI-native system</div>
-        </div>
-        <div class="dg-aug-item">
-          <i class="bi bi-diagram-3" aria-hidden="true"></i>
-          <div class="dg-aug-item-text"><span class="dg-aug-item-label">Business model</span>Restructured costs, new revenue model</div>
-        </div>
-        <div class="dg-aug-item">
-          <i class="bi bi-trophy" aria-hidden="true"></i>
-          <div class="dg-aug-item-text"><span class="dg-aug-item-label">Competitive position</span>Structural advantage, hard to replicate</div>
-        </div>
-        <div class="dg-aug-example">e.g. Klarna: 700 agents replaced · AI handled ⅔ of all chats in month one</div>
-      </div>
-    </div>
-  </div>
-</div>
-```
-
-Task augmentation and autonomous systems lead to fundamentally different business models, cost structures, and competitive positions — choosing between them is a strategic decision, not a technical one.
-
-:::
+![Task augmentation and autonomous systems lead to different business models, cost structures and competitive positions. Choosing between them is a strategic decision, not a technical one.](augmentation-autonomous.svg){fig-alt="Two stacked cards. Task augmentation: speeds up existing tasks, keeps the business model and lowers cost, and gives efficiency gains that rivals can copy. Autonomous systems: replace a whole process with an AI-native one, give a new cost structure and revenue model, and a structural advantage that is hard to copy." #fig-aug-vs-autonomous fig-align="center" width="90%"}
 
 Key activities here include developing an AI strategy aligned with co-innovation goals, identifying opportunities for both task improvement and new autonomous systems, forming partnerships, and testing AI-powered products in small-scale settings before a full launch. Working with external partners is especially important now, since most organisations lack the full range of skills needed for real AI co-innovation. Those willing to co-design with others rather than work alone are the ones who truly change their business models.
 
@@ -402,25 +85,25 @@ At this stage, actions should be driven by clear questions, just like in Part 2.
 
 ### Element 4: AI Value Realisation
 
-AI Value Realisation is not just the last step. It is a practice that should be present from the start—when building the data foundation, during data use and co-innovation, and all the way through to product launch. Treating it as something to do at the end leads to problems, like IBM Watson Health measuring agreement rates instead of real clinical results, or Amazon Alexa counting device activations instead of actual value per user.
+AI Value Realisation is not just the last step. It is a practice that should be present from the start—when building the data foundation, during data use and co-innovation, and all the way through to product launch. Treating it as something to do at the end leads to problems, like IBM Watson Health, whose case Part 2 examined and which tracked activity instead of outcomes, or Amazon Alexa, whose heavy but largely free usage did not turn into revenue.
 
 The element has three interdependent components: Value Architecture, Monetisation, and Valuation.
 
 Value Architecture makes sure AI projects are built around a clear value proposition for a specific group of customers. It asks the tough questions early: who is this for, what problem does it solve, how is it different from competitors, and how do we explain that difference? Without this, the AI project might work technically, but no one will want to buy it.
 
-Monetisation turns the value architecture into a means of making money. This should be done before starting development, not after. Setting up revenue streams, cost structures, and linking AI projects to long-term strategy is much easier to plan from the start than to add later. Palantir is a good example; they set up contracts based on outcomes, not just software access. Customers pay for solutions, not licenses. This approach made Palantir define exactly what problems they were solving before setting a price, so the business model and problem-solving went hand in hand.
+Monetisation turns the value architecture into a means of making money. This should be done before starting development, not after. Setting up revenue streams, cost structures, and linking AI projects to long-term strategy is much easier to plan from the start than to add later. Outcome-linked pricing, where part of the fee depends on a measured result, shows why: it forces the problem and the outcome to be defined before the price is set, so the business model and problem-solving go hand in hand.
 
 Valuation is the final piece. In AI, common KPIs like model accuracy or deployment numbers measure technology, not business results. As @Iansiti2020 points out, real AI value comes from better workflows and decisions at scale, not just from launching a model. The important KPIs are those that show if the main problem has been solved—like faster decisions, fewer errors, or customer issues fixed. These are harder to track, but they are the only ones that show if the business model works.
 
-@tbl-value-realisation summarises the three components and the question each one forces.
+### What practitioners add
 
-| Component | Question It Forces | What Bad Looks Like |
-|-----------|-------------------|---------------------|
-| Value Architecture | Who is this for, and what specifically does it solve? | Value proposition describes the technology, not the customer problem |
-| Monetisation | How does the organisation capture value, and when is that decided? | Revenue model designed after the product is built |
-| Valuation | Are we tracking outcomes or counting activity? | KPIs measure model performance, not business impact |
+The framework was derived from a systematic review of 23 studies and from interviews with eleven practitioners in three organisations [@Faustine2024]. The interviews support its main elements, although they were not designed to test it.
 
-: AI Value Realisation: Components, Questions, and Failure Modes {#tbl-value-realisation}
+- **Data foundation.** Respondents described data governance as the foundation of AI value. Acquisition, storage, protection and quality standards had to be settled first, and a clear data strategy came before advanced analytics.
+- **Value realisation.** Respondents found the value of AI hard to quantify and to communicate. They advised setting metrics from the first day of a project and agreeing the problem statement between the business and the AI team.
+- **Capabilities.** Respondents named collaboration with partners and between business and AI teams, leadership programmes and a culture of learning as conditions for realising value.
+
+The framework has not yet been tested in an organisation, and its validation is the main direction for further work.
 
 ## The Capabilities That Make It Work
 
@@ -428,77 +111,7 @@ The four elements need a base of technology, organisation, and leadership skills
 
 Technological capabilities include data infrastructure, AI platforms, cloud computing, and analytics. Organisational capabilities mean having a data-driven culture, skilled AI staff, and good governance. Together, these create an environment where AI can deliver real value, not just technical results.
 
-::: {#fig-capability-pillars}
-
-```{=html}
-<style>
-.dg-cap { font-family:'Jost',system-ui,sans-serif; background:#F8F9FA; border-radius:10px; padding:20px 16px 0; overflow-x:auto; }
-.dg-cap-inner { min-width:460px; display:flex; flex-direction:column; gap:0; }
-.dg-cap-pillars { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
-.dg-cap-pillar { background:#fff; border:1px solid #E9ECEF; border-radius:8px 8px 0 0; border-bottom:none; padding:14px 12px 16px; display:flex; flex-direction:column; gap:8px; position:relative; }
-.dg-cap-pillar::before { content:''; position:absolute; top:0;left:0;width:100%;height:4px;border-radius:8px 8px 0 0; }
-.dg-cap-pillar.tech::before { background:#1E293B; }
-.dg-cap-pillar.org::before { background:#8B5CF6; }
-.dg-cap-pillar.lead::before { background:#10B981; }
-.dg-cap-icon { width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px; }
-.dg-cap-pillar.tech .dg-cap-icon { background:rgba(30,41,59,.08);color:#1E293B; }
-.dg-cap-pillar.org .dg-cap-icon { background:rgba(139,92,246,.1);color:#8B5CF6; }
-.dg-cap-pillar.lead .dg-cap-icon { background:rgba(16,185,129,.1);color:#10B981; }
-.dg-cap-title { font-size:11px;font-weight:700;color:#1E293B;line-height:1.3; }
-.dg-cap-items { display:flex;flex-direction:column;gap:5px; }
-.dg-cap-item { font-size:9.5px;color:#6B7280;display:flex;align-items:flex-start;gap:5px;line-height:1.35; }
-.dg-cap-item::before { content:'·';font-weight:700;flex-shrink:0; }
-.dg-cap-foundation { background:#1E293B;border-radius:0 0 8px 8px;padding:10px 14px;display:flex;align-items:center;gap:8px; }
-.dg-cap-foundation i { font-size:14px;color:rgba(255,255,255,.7);flex-shrink:0; }
-.dg-cap-foundation-text { font-size:10px;font-weight:700;color:#fff;letter-spacing:.04em; }
-.dg-cap-foundation-sub { font-size:9.5px;color:rgba(255,255,255,.6);margin-left:4px; }
-</style>
-<div class="dg-cap" role="img" aria-label="Three capability pillars required for the AI Business Model Innovation Framework. Technological pillar: data infrastructure, AI and ML platforms, cloud computing, analytics tooling. Organisational pillar: data-driven culture, skilled AI teams, cross-functional alignment, governance frameworks. Leadership pillar: planned authority shifts to algorithms, AI-native decision making, risk appetite for AI bets, strategic AI literacy. All three pillars rest on a shared foundation — missing any one prevents value from flowing through the framework.">
-  <div class="dg-cap-inner">
-    <div class="dg-cap-pillars">
-      <div class="dg-cap-pillar tech">
-        <div class="dg-cap-icon" aria-hidden="true"><i class="bi bi-server"></i></div>
-        <div class="dg-cap-title">Technological</div>
-        <div class="dg-cap-items">
-          <span class="dg-cap-item">Data infrastructure</span>
-          <span class="dg-cap-item">AI / ML platforms</span>
-          <span class="dg-cap-item">Cloud computing</span>
-          <span class="dg-cap-item">Analytics tooling</span>
-        </div>
-      </div>
-      <div class="dg-cap-pillar org">
-        <div class="dg-cap-icon" aria-hidden="true"><i class="bi bi-people"></i></div>
-        <div class="dg-cap-title">Organisational</div>
-        <div class="dg-cap-items">
-          <span class="dg-cap-item">Data-driven culture</span>
-          <span class="dg-cap-item">Skilled AI teams</span>
-          <span class="dg-cap-item">Cross-functional alignment</span>
-          <span class="dg-cap-item">Governance frameworks</span>
-        </div>
-      </div>
-      <div class="dg-cap-pillar lead">
-        <div class="dg-cap-icon" aria-hidden="true"><i class="bi bi-person-check"></i></div>
-        <div class="dg-cap-title">Leadership</div>
-        <div class="dg-cap-items">
-          <span class="dg-cap-item">Planned authority shifts to algorithms</span>
-          <span class="dg-cap-item">AI-native decision-making</span>
-          <span class="dg-cap-item">Risk appetite for AI bets</span>
-          <span class="dg-cap-item">Strategic AI literacy</span>
-        </div>
-      </div>
-    </div>
-    <div class="dg-cap-foundation">
-      <i class="bi bi-building" aria-hidden="true"></i>
-      <span class="dg-cap-foundation-text">Shared Foundation</span>
-      <span class="dg-cap-foundation-sub">— missing any one pillar prevents value from flowing through the framework</span>
-    </div>
-  </div>
-</div>
-```
-
-Three capability pillars — technological, organisational, and leadership — must all be in place for the framework to deliver. Technology without leadership change is the most common gap.
-
-:::
+![The three capabilities on which the stages rest. The framework needs all three: technology, the organisation around it and the leadership that changes how decisions are made.](capabilities.svg){fig-alt="Three cards for the capabilities the framework rests on: technological, organisational and leadership, each with its main elements." #fig-capability-pillars fig-align="center" width="90%"}
 
 Leadership skills are often overlooked but are the most important. As @Iansiti2020 explains, AI-native organisations do more than just use AI tools; they change how decisions are made, shifting authority from people to algorithms in planned ways. This is a leadership choice, not just a tech upgrade. The organisations that get the most value from AI are those where leaders understand this shift and make it happen on purpose, not by accident.
 
@@ -508,7 +121,7 @@ When these capabilities are missing, the problem is not with technology—it is 
 
 The four-part framework also works as a diagnostic tool. When used on any AI project, it reveals problems that most organisations only notice after they have already invested.
 
-Sometimes, the value proposition focuses on the technology instead of the customer. The organisation can explain what its AI does, but not what problem it solves for a specific buyer. For example, IBM Watson Health’s marketing talked about what Watson could do with data, but never clearly said which clinical outcome it improved, for which patients, or in what setting. A value proposition based on features, not real problems, does not help customers decide to buy.
+Sometimes, the value proposition focuses on the technology instead of the customer. The organisation can explain what its AI does, but not what problem it solves for a specific buyer. For example, IBM's marketing for Watson for Oncology was reported to have greatly oversold the product's capabilities, which were not backed by clinical evidence [@HealthcareDive2022]. A value proposition based on features, not real problems, does not help customers decide to buy.
 
 Monetisation is retrofitted. The revenue model was designed after the product was built, which means it captures activity rather than value. Platform subscriptions, per-seat licensing, and usage fees charge for access to a capability rather than for problem resolution. Outcome-linked revenue models require a precise definition of the outcome before the contract can be written. That discipline forces the diagnostic precision that activity-based models allow organisations to avoid. Organisations that retrofit monetisation consistently end up with a revenue model that the customer’s buying process was never designed to accommodate.
 
