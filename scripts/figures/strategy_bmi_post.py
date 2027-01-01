@@ -1,8 +1,9 @@
-"""Figures of the post "The Missing Layer: How AI Business Models Capture Value" (pages/blog/posts/2026/05), in the book style.
+"""Figures of the post on AI business models (pages/blog/posts/2026/05), in the book style.
 
-Same standard as ``strategy_kernel_post.py``: ``umeme.style.diagrams`` (millimetres, Jost headings, Libre Franklin labels, blue for the
-subject, orange for what to notice, slate for the rest, pale tints for areas), a canvas 92 mm wide so that the type stays legible at
-the width of a phone, and a white card so that each figure reads in the dark theme. Run with the umeme environment::
+Same standard as ``strategy_kernel_post.py``: ``umeme.style.diagrams`` (millimetres, Jost headings, Libre
+Franklin labels, blue for the subject, orange for what to notice, slate for the rest, pale tints for areas), a
+canvas 92 mm wide so that the type stays legible at the width of a phone, and a white card so that each figure
+reads in the dark theme. Run with the umeme environment::
 
     ../umeme/.venv/bin/python scripts/figures/strategy_bmi_post.py
 """
@@ -17,16 +18,27 @@ from matplotlib.patches import Circle, FancyArrowPatch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from strategy_kernel_post import PAD, SMALL, W, arrow, canvas, card, wrap  # noqa: E402
-
+from strategy_kernel_post import SMALL, W, arrow, canvas, card, wrap  # noqa: E402
 from umeme.style.diagrams import HEADING, MEDIUM, TEXT, _glyph, _text  # noqa: E402
-from umeme.style.tokens import INFO, INFO_TINT, LABEL, NETWORK, PV, REFERENCE, SLATE_50, SLATE_300, STROKE, WARNING_TINT, ink  # noqa: E402
+from umeme.style.tokens import (  # noqa: E402
+    INFO,
+    INFO_TINT,
+    LABEL,
+    NETWORK,
+    PV,
+    REFERENCE,
+    SLATE_50,
+    SLATE_300,
+    STROKE,
+    WARNING_TINT,
+    ink,
+)
 
 OUT = Path(__file__).resolve().parents[2] / "pages" / "blog" / "posts" / "2026" / "05"
 
 
 def framework():
-    """Three stages in order, the results of an offering feeding back to the data, and value realisation through all of them."""
+    """Three stages in order, results feeding back to the data, and value realisation through all of them."""
     height = 109.0
     fig, ax = canvas(height)
     stages = [
@@ -47,10 +59,46 @@ def framework():
             arrow(ax, (cw / 2, y - 0.6), (cw / 2, ys[i + 1] + h + 0.6), INFO)
     # Feedback from the third stage to the first, along the right edge.
     xf = cw + 4.0
-    ax.add_patch(FancyArrowPatch((cw + 0.6, ys[2] + h / 2), (xf, ys[2] + h / 2), arrowstyle="-", mutation_scale=7, linewidth=STROKE, color=PV, linestyle=(0, (3, 2)), zorder=3, shrinkA=0, shrinkB=0))
-    ax.add_patch(FancyArrowPatch((xf, ys[2] + h / 2), (xf, ys[0] + h / 2), arrowstyle="-", mutation_scale=7, linewidth=STROKE, color=PV, linestyle=(0, (3, 2)), zorder=3, shrinkA=0, shrinkB=0))
+    ax.add_patch(
+        FancyArrowPatch(
+            (cw + 0.6, ys[2] + h / 2),
+            (xf, ys[2] + h / 2),
+            arrowstyle="-",
+            mutation_scale=7,
+            linewidth=STROKE,
+            color=PV,
+            linestyle=(0, (3, 2)),
+            zorder=3,
+            shrinkA=0,
+            shrinkB=0,
+        )
+    )
+    ax.add_patch(
+        FancyArrowPatch(
+            (xf, ys[2] + h / 2),
+            (xf, ys[0] + h / 2),
+            arrowstyle="-",
+            mutation_scale=7,
+            linewidth=STROKE,
+            color=PV,
+            linestyle=(0, (3, 2)),
+            zorder=3,
+            shrinkA=0,
+            shrinkB=0,
+        )
+    )
     arrow(ax, (xf, ys[0] + h / 2), (cw + 0.6, ys[0] + h / 2), PV, dash=(0, (3, 2)))
-    _text(ax, (W - 1.0, ys[1] + h / 2), "Results feed back to the data", TEXT, SMALL - 0.6, ink(PV), ha="center", va="center", rotation=90)
+    _text(
+        ax,
+        (W - 1.0, ys[1] + h / 2),
+        "Results feed back to the data",
+        TEXT,
+        SMALL - 0.6,
+        ink(PV),
+        ha="center",
+        va="center",
+        rotation=90,
+    )
     # Value realisation: present in every stage, three components.
     y0 = 0.0
     ph = ys[2] - gap - 1.0
@@ -75,12 +123,32 @@ def augmentation():
     height = 108.0
     fig, ax = canvas(height)
     cards = [
-        ("layers", "Task augmentation", NETWORK, SLATE_50, SLATE_300,
-         [("What changes", "Speed and accuracy of existing tasks"), ("Business model", "Same structure, a lower cost"), ("Position", "Efficiency gains that rivals can copy")],
-         "Examples: faster contract drafting, better demand forecasts"),
-        ("cpu", "Autonomous systems", INFO, INFO_TINT, "none",
-         [("What changes", "A whole process replaced by an AI-native one"), ("Business model", "New cost structure and revenue model"), ("Position", "A structural advantage that is hard to copy")],
-         "Example: Klarna's assistant handled two-thirds of chats in its first month"),
+        (
+            "layers",
+            "Task augmentation",
+            NETWORK,
+            SLATE_50,
+            SLATE_300,
+            [
+                ("What changes", "Speed and accuracy of existing tasks"),
+                ("Business model", "Same structure, a lower cost"),
+                ("Position", "Efficiency gains that rivals can copy"),
+            ],
+            "Examples: faster contract drafting, better demand forecasts",
+        ),
+        (
+            "cpu",
+            "Autonomous systems",
+            INFO,
+            INFO_TINT,
+            "none",
+            [
+                ("What changes", "A whole process replaced by an AI-native one"),
+                ("Business model", "New cost structure and revenue model"),
+                ("Position", "A structural advantage that is hard to copy"),
+            ],
+            "Example: Klarna's assistant handled two-thirds of chats in its first month",
+        ),
     ]
     ch, gap = 50.0, 8.0
     for i, (glyph, name, colour, face, edge, rows, example) in enumerate(cards):
