@@ -58,17 +58,23 @@ def caption_math(ax, xy, tex, colour=REFERENCE, size=SMALL + 4.0, ha="center"):
     ax.text(xy[0], xy[1], tex, color=colour, fontsize=size, ha=ha, va="center", zorder=5)
 
 
+def math_node(ax, left, bottom, width, height, tex, face, edge, colour, size=SMALL + 5.0):
+    """A card whose label is a mathematical expression."""
+    card(ax, left, bottom, width, height, face, edge)
+    caption_math(ax, (left + width / 2, bottom + height / 2), tex, colour, size)
+
+
 def quantile_regression():
     """Quantile regression: the levels are fixed inputs of the value network."""
     height = 50.0
     fig, ax = canvas(height)
-    node(ax, 0, 0, COLUMN, 9.0, "Hidden state", SLATE_50, SLATE_300, ink(NETWORK))
-    node(ax, 0, 19.0, COLUMN, 13.0, "Quantile value\nnetwork", INFO_TINT, INFO, ink(INFO))
+    math_node(ax, 0, 0, COLUMN, 9.0, r"$\phi(h_g)$", SLATE_50, SLATE_300, ink(NETWORK))
+    math_node(ax, 0, 19.0, COLUMN, 11.0, r"$\mathrm{QVN}$", INFO_TINT, INFO, ink(INFO))
     arrow(ax, (COLUMN / 2, 9.6), (COLUMN / 2, 18.4), NETWORK)
-    arrow(ax, (COLUMN / 2, 32.6), (COLUMN / 2, 39.0), NETWORK)
-    caption_math(ax, (COLUMN / 2, 44.0), r"$Q_\theta(\tau)$", ink(NETWORK))
-    caption_math(ax, (RIGHT + COLUMN / 2, 25.5), r"$\tau$ fixed", ink(NETWORK))
-    arrow(ax, (RIGHT - 1.0, 25.5), (COLUMN + 0.6, 25.5), NETWORK)
+    arrow(ax, (COLUMN / 2, 30.6), (COLUMN / 2, 39.0), NETWORK)
+    caption_math(ax, (COLUMN / 2, 44.0), r"$Q_\theta(\tau)$", ink(NETWORK), SMALL + 7.0)
+    caption_math(ax, (RIGHT + COLUMN / 2, 24.5), r"$\tau$", ink(NETWORK), SMALL + 9.0)
+    arrow(ax, (RIGHT - 1.0, 24.5), (COLUMN + 0.6, 24.5), NETWORK)
     fig.savefig(OUT / "fpqr-qr.svg", pad_inches=0.0)
 
 
@@ -76,20 +82,24 @@ def fpqr():
     """FPQR: a fraction proposal network reads the same hidden state and supplies the levels."""
     height = 50.0
     fig, ax = canvas(height)
-    node(ax, 0, 0, W, 9.0, "Hidden state", SLATE_50, SLATE_300, ink(NETWORK))
-    node(ax, 0, 19.0, COLUMN, 13.0, "Quantile value\nnetwork", INFO_TINT, INFO, ink(INFO))
-    node(ax, RIGHT, 19.0, COLUMN, 13.0, "Fraction proposal\nnetwork", WARNING_TINT, PV, ink(PV))
-    arrow(ax, (COLUMN / 2, 9.6), (COLUMN / 2, 18.4), NETWORK)
-    arrow(ax, (RIGHT + COLUMN / 2, 9.6), (RIGHT + COLUMN / 2, 18.4), PV)
-    arrow(ax, (RIGHT - 0.6, 25.5), (COLUMN + 0.6, 25.5), PV)
-    caption_math(ax, (W / 2, 30.5), r"$\hat{\tau}_\theta$", ink(PV))
-    arrow(ax, (COLUMN / 2, 32.6), (COLUMN / 2, 39.0), NETWORK)
-    caption_math(ax, (COLUMN / 2, 44.0), r"$Q_\theta(\hat{\tau}_\theta)$", ink(NETWORK))
+    mid = W / 2
+    math_node(ax, mid - 13.0, 0, 26.0, 9.0, r"$\phi(h_g)$", SLATE_50, SLATE_300, ink(NETWORK))
+    math_node(ax, 0, 19.0, COLUMN, 11.0, r"$\mathrm{QVN}$", INFO_TINT, INFO, ink(INFO))
+    math_node(ax, RIGHT, 19.0, COLUMN, 11.0, r"$\mathrm{FPN}$", WARNING_TINT, PV, ink(PV))
+    for x in (COLUMN / 2, RIGHT + COLUMN / 2):
+        ax.plot([x, x], [4.5, 13.0], color=ink(NETWORK), lw=0.9, zorder=2)
+        arrow(ax, (x, 12.6), (x, 18.4), NETWORK)
+    ax.plot([COLUMN / 2, mid - 13.6], [4.5, 4.5], color=ink(NETWORK), lw=0.9, zorder=2)
+    ax.plot([mid + 13.6, RIGHT + COLUMN / 2], [4.5, 4.5], color=ink(NETWORK), lw=0.9, zorder=2)
+    arrow(ax, (RIGHT - 0.6, 24.5), (COLUMN + 0.6, 24.5), PV)
+    caption_math(ax, (mid, 30.0), r"$\hat{\tau}_\theta$", ink(PV), SMALL + 7.0)
+    arrow(ax, (COLUMN / 2, 30.6), (COLUMN / 2, 39.0), NETWORK)
+    caption_math(ax, (COLUMN / 2, 44.0), r"$Q_\theta(\hat{\tau}_\theta)$", ink(NETWORK), SMALL + 7.0)
     fig.savefig(OUT / "fpqr-fpqr.svg", pad_inches=0.0)
 
 
 if __name__ == "__main__":
     mpl.rcParams["svg.fonttype"] = "path"
-    mpl.rcParams["mathtext.fontset"] = "stixsans"
+    mpl.rcParams["mathtext.fontset"] = "cm"
     quantile_regression()
     fpqr()
